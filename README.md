@@ -1,5 +1,8 @@
 # LogSense AI
 
+**[Open the live application](https://logsense-ai-basil.streamlit.app/)**  
+Streamlit Community Cloud runs the full ten-model version from this repository's main branch.
+
 ## Try a prediction in one minute
 
 1. Open **Single Log Detector** in the sidebar. Leave **Stacking** selected.
