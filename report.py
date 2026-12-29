@@ -59,7 +59,7 @@ NumPy seed 42 produces 350 normal events and 150 anomalies across authentication
 
 ## Data preprocessing
 
-Convert timestamps to UTC, coerce invalid measurements to missing for training transformations, and audit missing values, duplicates, correlations, IQR and z-scores. Dataset integrity checks reject corrupt source files. Preserve valid extremes. Extract hour, weekday, weekend, night, error, failure fraction, mean utilization fraction, message length and status family. Exclude IDs, IP and both outcome fields. Learn median and mode imputation, standardization, one-hot categories, at most 36 TF-IDF words and the 24 strongest ANOVA features inside training partitions only.
+Convert timestamps to UTC, coerce invalid measurements to missing for training transformations, and audit missing values, duplicates, correlations, IQR and z-scores. Dataset integrity checks reject corrupt source files. Preserve valid extremes. Extract hour, weekday, weekend, night, error, failure fraction, mean utilization fraction, message length and status family. Exclude IDs, IP and both outcome fields. Learn median and mode imputation, standardization, one-hot categories, at most 36 TF-IDF words and the 24 strongest (30 for MobileNetV2) ANOVA features inside training partitions only.
 
 ## Machine learning techniques
 
@@ -67,17 +67,19 @@ Logistic regression models additive effects, KNN compares local neighbors, a tre
 
 ## Ensemble learning techniques
 
-Bagging resamples trees. AdaBoost emphasizes mistakes with shallow trees. Stacking trains a logistic combiner on three-fold out-of-fold probabilities from independent logistic, KNN and tree pipelines. Soft voting averages logistic, KNN and forest scores.
+Bagging resamples trees. Gradient Boosting adds trees to reduce binary log loss. Stacking trains a logistic combiner on three-fold out-of-fold probabilities from independent logistic, KNN and tree pipelines. Soft voting averages logistic, KNN and forest scores.
 
 ## Deep learning architecture
 
-The ANN maps 24 inputs through 32 ReLU units, dropout 0.2, 16 ReLU units and one sigmoid. Both classifiers use Adam, binary cross-entropy, batches of 16 and up to 50 epochs. Validation loss controls early stopping with patience six and best-weight restoration.
+The ANN maps 24 inputs through 32 ReLU units, dropout 0.2, 16 ReLU units and one sigmoid. Both classifiers use Adam, binary cross-entropy and batches of 16. The ANN allows 50 epochs with patience six. MobileNetV2 allows four with patience two. Both restore the weights with the lowest inner validation loss.
 
 ## Pre-training and transfer learning
 
-The local autoencoder compresses 24 inputs through 32, 16 and 8 units, then reconstructs through 16 and 32 units with a linear output and squared loss. Only normal inner training rows enter reconstruction for 30 epochs. The learned input selector uses training labels. A reloaded frozen encoder feeds a 12-unit supervised head and sigmoid. All weights are initialized locally and rebuilt per fold.
+We use the official ImageNet MobileNetV2 backbone without its original classifier. Within each fold, scale 30 selected measurements to [0,1], append six zeros and reshape to a 6 by 6 grid. Repeat across three channels, resize to 96 by 96 and map to [-1,1]. Fine-tune the last 100 layers except batch normalization at learning rate 0.0001. Global average pooling feeds a sigmoid. Spatial adjacency is artificial, so photo features may transfer poorly. Each fold starts from the same bundled pretrained weights.
 
 ## Model evaluation
+
+An earlier experiment evaluated this same test set. The revised models follow the course example. The test set remains separate from fitting, but reuse limits independent confirmation. Default columns show performance at threshold 0.5 on the same outer scores.
 
 The highest mean development F1 wins, with anomaly recall breaking ties. Selection and thresholds are saved before scoring the same 100 held-out rows once per frozen model. Precision measures correct alerts among alerts. Recall measures detected anomalies among anomalies. F1 is their harmonic mean. AUC measures ranking and AP summarizes precision over recall increments. The always-normal reference obtained {reference["accuracy"]:.1%} accuracy and {reference["1"]["recall"]:.1%} anomaly recall.
 
@@ -115,7 +117,7 @@ Evaluate with permissioned, anonymized events using incident groups and chronolo
 
 - [Scikit-learn, cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html)
 - [Scikit-learn, ensemble methods](https://scikit-learn.org/stable/modules/ensemble.html)
-- [TensorFlow, introduction to autoencoders](https://www.tensorflow.org/tutorials/generative/autoencoder)
+- [Keras, MobileNetV2](https://keras.io/api/applications/mobilenet/)
 - [Keras, EarlyStopping](https://keras.io/api/callbacks/early_stopping/)
 """
     (ROOT / "docs").mkdir(exist_ok=True)

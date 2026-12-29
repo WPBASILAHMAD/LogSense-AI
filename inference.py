@@ -15,11 +15,11 @@ NAMES = [
     "Decision Tree",
     "Random Forest",
     "Bagging",
-    "AdaBoost",
+    "Gradient Boosting",
     "Stacking",
     "Voting",
     "ANN",
-    "Pre-trained Autoencoder Classifier",
+    "MobileNetV2",
 ]
 
 
@@ -39,7 +39,14 @@ def scores(model, x):
     # Use the score for class 1 (anomaly). Disable training behavior such as dropout during prediction.
     if isinstance(model, tuple):
         prep, net = model
-        return net(prep.transform(x), training=False).numpy().ravel()
+        # Bound image memory even for a 2,000-row upload.
+        vectors = prep.transform(x)
+        return np.concatenate(
+            [
+                net(vectors[start : start + 16], training=False).numpy().ravel()
+                for start in range(0, len(vectors), 16)
+            ]
+        )
     return model.predict_proba(x)[:, 1]
 
 

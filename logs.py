@@ -316,7 +316,7 @@ def features(frame):
     return x[CONT + CAT + ["Log_Message"]]
 
 
-def preprocess():
+def preprocess(k=24):
     # Build a fresh pipeline so each training fold learns its own medians, vocabulary and scaling.
     return make_pipeline(
         FunctionTransformer(features),
@@ -345,7 +345,7 @@ def preprocess():
             ],
             sparse_threshold=0,
         ),
-        SelectKBest(f_classif, k=24),
+        SelectKBest(f_classif, k=k),
     )
 
 

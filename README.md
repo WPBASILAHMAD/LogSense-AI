@@ -74,7 +74,7 @@ LogSense-AI/
 ├── notebooks/Log_Anomaly_Detection.ipynb
 ├── models/
 │   ├── 0.joblib … 9.joblib
-│   ├── 8.keras, 9.keras, autoencoder.keras, encoder.keras
+│   ├── 8.keras, 9.keras, mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_96_no_top.h5
 │   └── metadata.json
 ├── reports/
 │   ├── baseline.csv, ensemble.csv, comparison.csv, folds.csv, folds.json
@@ -88,6 +88,12 @@ LogSense-AI/
     ├── PROJECT_REPORT.md, DATASET_DESCRIPTION.md, USER_MANUAL.md
     └── ALGORITHM_EXPLANATIONS.md, VIVA_QUESTIONS.md, DEPLOYMENT.md
 ```
+
+## Ten models in the classroom comparison
+
+The four baselines are Logistic Regression, KNN, Decision Tree and Random Forest. The four ensembles are Bagging, Gradient Boosting, Stacking and Voting. The neural models are an ANN and ImageNet-pretrained MobileNetV2. Training and inference use local files after setup. The synthetic CSV is the only source of server logs. The [weight provenance](docs/MOBILENET.md) explains the separate image pretraining step.
+
+DefaultF1 and related columns report the same outer predictions at 0.5. F1 uses thresholds chosen inside each training partition. Changing the threshold changes decisions without changing the scores. The original experiment already used this test split, so independent replication would require new unseen events.
 
 ## Interpretation
 
