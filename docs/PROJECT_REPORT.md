@@ -30,7 +30,7 @@ NumPy seed 42 produces 350 normal events and 150 anomalies across authentication
 
 ## Data preprocessing
 
-Convert timestamps to UTC, coerce invalid measurements to missing for training transformations, and audit missing values, duplicates, correlations, IQR and z-scores. Dataset integrity checks reject corrupt source files. Preserve valid extremes. Extract hour, weekday, weekend, night, error, failure fraction, mean utilization fraction, message length and status family. Exclude IDs, IP and both outcome fields. Learn median and mode imputation, standardization, one-hot categories, at most 36 TF-IDF words and the 24 strongest ANOVA features inside training partitions only.
+Convert timestamps to UTC, coerce invalid measurements to missing for training transformations, and audit missing values, duplicates, correlations, IQR and z-scores. Dataset integrity checks reject corrupt source files. Preserve valid extremes. Extract hour, weekday, weekend, night, error, failure fraction, mean utilization fraction, message length and status family. Exclude IDs, IP and both outcome fields. Learn median and mode imputation, standardization, one-hot categories, at most 36 TF-IDF words and the 24 strongest (30 for MobileNetV2) ANOVA features inside training partitions only.
 
 ## Machine learning techniques
 
@@ -38,17 +38,19 @@ Logistic regression models additive effects, KNN compares local neighbors, a tre
 
 ## Ensemble learning techniques
 
-Bagging resamples trees. AdaBoost emphasizes mistakes with shallow trees. Stacking trains a logistic combiner on three-fold out-of-fold probabilities from independent logistic, KNN and tree pipelines. Soft voting averages logistic, KNN and forest scores.
+Bagging resamples trees. Gradient Boosting adds trees to reduce binary log loss. Stacking trains a logistic combiner on three-fold out-of-fold probabilities from independent logistic, KNN and tree pipelines. Soft voting averages logistic, KNN and forest scores.
 
 ## Deep learning architecture
 
-The ANN maps 24 inputs through 32 ReLU units, dropout 0.2, 16 ReLU units and one sigmoid. Both classifiers use Adam, binary cross-entropy, batches of 16 and up to 50 epochs. Validation loss controls early stopping with patience six and best-weight restoration.
+The ANN maps 24 inputs through 32 ReLU units, dropout 0.2, 16 ReLU units and one sigmoid. Both classifiers use Adam, binary cross-entropy and batches of 16. The ANN allows 50 epochs with patience six. MobileNetV2 allows four with patience two. Both restore the weights with the lowest inner validation loss.
 
 ## Pre-training and transfer learning
 
-The local autoencoder compresses 24 inputs through 32, 16 and 8 units, then reconstructs through 16 and 32 units with a linear output and squared loss. Only normal inner training rows enter reconstruction for 30 epochs. The learned input selector uses training labels. A reloaded frozen encoder feeds a 12-unit supervised head and sigmoid. All weights are initialized locally and rebuilt per fold.
+We use the official ImageNet MobileNetV2 backbone without its original classifier. Within each fold, scale 30 selected measurements to [0,1], append six zeros and reshape to a 6 by 6 grid. Repeat across three channels, resize to 96 by 96 and map to [-1,1]. Fine-tune the last 100 layers except batch normalization at learning rate 0.0001. Global average pooling feeds a sigmoid. Spatial adjacency is artificial, so photo features may transfer poorly. Each fold starts from the same bundled pretrained weights.
 
 ## Model evaluation
+
+An earlier experiment evaluated this same test set. The revised models follow the course example. The test set remains separate from fitting, but reuse limits independent confirmation. Default columns show performance at threshold 0.5 on the same outer scores.
 
 The highest mean development F1 wins, with anomaly recall breaking ties. Selection and thresholds are saved before scoring the same 100 held-out rows once per frozen model. Precision measures correct alerts among alerts. Recall measures detected anomalies among anomalies. F1 is their harmonic mean. AUC measures ranking and AP summarizes precision over recall increments. The always-normal reference obtained 70.0% accuracy and 0.0% anomaly recall.
 
@@ -59,17 +61,17 @@ Only the first two numeric columns summarize validation. Remaining columns use h
 |Model|CV F1 ± SD|CV recall|Accuracy|Precision|Recall|F1|ROC-AUC|AP|
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 |Stacking|0.790 ± 0.056|0.867|0.850|0.703|0.867|0.776|0.924|0.798|
-|Voting|0.783 ± 0.035|0.833|0.860|0.750|0.800|0.774|0.919|0.801|
+|Voting|0.778 ± 0.037|0.833|0.860|0.750|0.800|0.774|0.918|0.801|
+|Gradient Boosting|0.773 ± 0.047|0.833|0.900|0.857|0.800|0.828|0.927|0.825|
 |KNN|0.761 ± 0.056|0.808|0.830|0.783|0.600|0.679|0.901|0.781|
 |ANN|0.750 ± 0.051|0.775|0.780|0.700|0.467|0.560|0.886|0.733|
-|Bagging|0.744 ± 0.030|0.825|0.860|0.722|0.867|0.788|0.915|0.793|
-|Random Forest|0.706 ± 0.058|0.817|0.890|0.806|0.833|0.820|0.915|0.806|
+|Bagging|0.748 ± 0.027|0.858|0.860|0.722|0.867|0.788|0.916|0.795|
+|Random Forest|0.726 ± 0.067|0.817|0.890|0.806|0.833|0.820|0.917|0.809|
 |Logistic Regression|0.699 ± 0.041|0.775|0.760|0.650|0.433|0.520|0.867|0.723|
 |Decision Tree|0.680 ± 0.094|0.683|0.810|0.704|0.633|0.667|0.768|0.547|
-|AdaBoost|0.675 ± 0.037|0.833|0.800|0.778|0.467|0.583|0.889|0.776|
-|Pre-trained Autoencoder Classifier|0.577 ± 0.076|0.558|0.800|0.667|0.667|0.667|0.825|0.642|
+|MobileNetV2|0.523 ± 0.046|0.708|0.740|0.700|0.233|0.350|0.751|0.641|
 
-The mean F1 gap between Stacking and Voting was 0.007. Compare this with the fold variability in the table. The ranking is a selection rule and does not establish statistical superiority. The highest observed test F1 belonged to Random Forest (0.820). Choosing again using this observation would turn the test set into another validation set.
+The mean F1 gap between Stacking and Voting was 0.012. Compare this with the fold variability in the table. The ranking is a selection rule and does not establish statistical superiority. The highest observed test F1 belonged to Gradient Boosting (0.828). Choosing again using this observation would turn the test set into another validation set.
 
 The three largest random forest impurity contributions were Response_Time, Data_Transferred, Failed_Attempts. These features reflect changes in service latency, traffic or resource conditions. The importance values describe only the forest, not the other nine models.
 
@@ -95,5 +97,5 @@ Evaluate with permissioned, anonymized events using incident groups and chronolo
 
 - [Scikit-learn, cross-validation](https://scikit-learn.org/stable/modules/cross_validation.html)
 - [Scikit-learn, ensemble methods](https://scikit-learn.org/stable/modules/ensemble.html)
-- [TensorFlow, introduction to autoencoders](https://www.tensorflow.org/tutorials/generative/autoencoder)
+- [Keras, MobileNetV2](https://keras.io/api/applications/mobilenet/)
 - [Keras, EarlyStopping](https://keras.io/api/callbacks/early_stopping/)

@@ -96,7 +96,20 @@ def test_pretraining():
     assert prep.transform(dev.head()).shape == (5, 30)
     base = next(layer for layer in model.layers if isinstance(layer, keras.Model))
     assert base.input_shape == (None, 96, 96, 3)
-    assert all(not layer.trainable for layer in base.layers[:-100])
+    # Keras can reset the flag on a weightless InputLayer when reloading.
+    # Verify the actual parameters as well as the absence of trainable weights.
+    original = keras.applications.MobileNetV2(
+        include_top=False, input_shape=(96, 96, 3), weights=str(weights)
+    )
+    for trained, initial in zip(base.layers[:-100], original.layers[:-100], strict=True):
+        assert not trained.trainable_weights
+        for saved, source in zip(trained.get_weights(), initial.get_weights(), strict=True):
+            np.testing.assert_array_equal(saved, source)
+    assert any(
+        not np.array_equal(trained.kernel.numpy(), initial.kernel.numpy())
+        for trained, initial in zip(base.layers[-100:], original.layers[-100:], strict=True)
+        if isinstance(trained, keras.layers.Conv2D)
+    )
     assert all(
         not layer.trainable
         for layer in base.layers
