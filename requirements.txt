@@ -1,0 +1,4 @@
+-r lite.txt
+tensorflow==2.18.1; platform_system != "Linux"
+tensorflow-cpu==2.18.1; platform_system == "Linux"
+keras==3.8.0

@@ -1,0 +1,501 @@
+Log_ID,Timestamp,IP_Address,Log_Level,Service,Event_Type,Log_Message,Failed_Attempts,Request_Count,CPU_Usage,Memory_Usage,Response_Time,Data_Transferred,Status_Code,Anomaly_Type,Label
+L0001,2025-03-01T00:35:58,10.37.22.238,INFO,identity,refresh,"Processed refresh on /v4/orders via east pool, HTTP 502",1,52,11.19,70.93,674.3,8.12,502,Server Errors,1
+L0002,2025-03-01T01:33:18,10.3.24.116,INFO,billing,sync,"Recorded sync on /v3/items via central pool, HTTP 401",3,107,29.73,42.49,164.29,9.77,401,Normal Activity,0
+L0003,2025-03-01T02:43:21,10.174.229.220,ERROR,gateway,refresh,"Handled refresh on /v1/jobs via central pool, HTTP 503",2,10,16.53,51.14,358.61,3.33,503,Server Errors,1
+L0004,2025-03-01T03:01:44,10.171.205.246,INFO,worker,query,"Processed query on /v1/tokens via east pool, HTTP 200",0,31,38.4,60.85,89.92,5.43,200,Normal Activity,0
+L0005,2025-03-01T04:55:40,10.130.13.18,INFO,gateway,dispatch,"Recorded dispatch on /v3/reports via central pool, HTTP 204",0,94,66.42,55.61,407.81,4.86,204,Normal Activity,0
+L0006,2025-03-01T05:36:58,10.40.38.118,WARN,storage,dispatch,"Processed dispatch on /v4/jobs via west pool, HTTP 404",4,48,18.93,71.79,113.11,2.73,404,Normal Activity,0
+L0007,2025-03-01T06:30:30,10.235.9.76,INFO,worker,query,"Completed query on /v2/accounts via central pool, HTTP 201",0,169,80.07,58.76,185.63,15.23,201,Normal Activity,0
+L0008,2025-03-01T07:25:06,10.142.226.33,INFO,storage,sync,"Completed sync on /v3/accounts via local pool, HTTP 302",0,178,64.92,86.15,424.34,6.44,302,Memory Overload,1
+L0009,2025-03-01T08:55:15,10.111.211.180,INFO,catalog,query,"Handled query on /v1/jobs via local pool, HTTP 200",0,39,29.9,60.57,80.3,8.24,200,Normal Activity,0
+L0010,2025-03-01T09:51:23,10.106.214.234,INFO,catalog,refresh,"Finished refresh on /v1/profiles via central pool, HTTP 201",4,127,46.49,44.88,28.83,3.85,201,Normal Activity,0
+L0011,2025-03-01T10:59:20,10.49.74.50,INFO,identity,upload,"Completed upload on /v1/items via central pool, HTTP 200",1,18,53.7,44.56,290.68,1.69,200,Normal Activity,0
+L0012,2025-03-01T11:29:24,10.136.196.176,INFO,worker,sync,"Completed sync on /v2/tokens via west pool, HTTP 200",1,15,43.04,40.57,120.17,8.43,200,Normal Activity,0
+L0013,2025-03-01T12:51:07,10.107.78.37,INFO,identity,session,"Recorded session on /v2/reports via central pool, HTTP 200",1,57,29.99,39.85,60.4,72.57,200,Suspicious Data Transfer,1
+L0014,2025-03-01T13:35:54,10.166.141.245,ERROR,gateway,session,"Recorded session on /v2/jobs via local pool, HTTP 429",2,51,27.86,57.11,52.45,17.16,429,Normal Activity,0
+L0015,2025-03-01T14:39:14,10.198.2.220,INFO,gateway,upload,"Closed upload on /v3/tokens via central pool, HTTP 200",9,37,64.71,93.39,78.2,1.89,200,Failed Authentication,1
+L0016,2025-03-01T15:44:23,10.89.199.217,INFO,catalog,query,"Processed query on /v3/objects via local pool, HTTP 200",1,67,41.03,81.03,137.0,5.59,200,Normal Activity,0
+L0017,2025-03-01T16:54:09,10.255.219.179,INFO,identity,refresh,"Handled refresh on /v1/items via central pool, HTTP 503",1,18,17.12,36.85,36.63,3.54,503,Normal Activity,0
+L0018,2025-03-01T17:44:04,10.0.72.16,INFO,identity,query,"Processed query on /v4/profiles via west pool, HTTP 403",14,37,74.37,53.88,502.77,1.29,403,Failed Authentication,1
+L0019,2025-03-01T18:33:41,10.35.9.239,INFO,identity,upload,"Closed upload on /v2/accounts via local pool, HTTP 201",2,46,60.33,66.85,403.54,2.67,201,Normal Activity,0
+L0020,2025-03-01T19:57:35,10.125.100.59,INFO,worker,dispatch,"Finished dispatch on /v2/profiles via local pool, HTTP 200",0,20,0.0,34.9,60.03,2.34,200,Normal Activity,0
+L0021,2025-03-01T20:24:59,10.220.174.85,INFO,identity,query,"Recorded query on /v2/profiles via local pool, HTTP 302",0,68,26.29,54.72,127.5,1.06,302,Normal Activity,0
+L0022,2025-03-01T21:13:41,10.121.61.23,INFO,catalog,session,"Handled session on /v3/items via central pool, HTTP 404",0,79,27.87,41.59,222.27,4.84,404,Normal Activity,0
+L0023,2025-03-01T22:34:09,10.38.81.140,WARN,worker,upload,"Handled upload on /v4/orders via central pool, HTTP 404",1,9,33.36,59.87,1456.68,4.76,404,Abnormal Response Time,1
+L0024,2025-03-01T23:47:57,10.37.152.61,INFO,identity,dispatch,"Closed dispatch on /v4/orders via east pool, HTTP 200",0,113,58.03,68.9,267.05,7.04,200,Normal Activity,0
+L0025,2025-03-02T00:07:33,10.184.12.114,WARN,billing,refresh,"Handled refresh on /v2/accounts via east pool, HTTP 200",1,24,51.58,57.47,63.63,4.16,200,Normal Activity,0
+L0026,2025-03-02T01:35:40,10.68.194.183,INFO,catalog,dispatch,"Recorded dispatch on /v3/jobs via local pool, HTTP 201",0,68,20.04,57.37,350.93,15.95,201,Normal Activity,0
+L0027,2025-03-02T02:59:00,10.233.62.54,INFO,worker,dispatch,"Processed dispatch on /v4/reports via local pool, HTTP 200",1,203,54.26,44.36,159.96,2.05,200,Excessive Requests,1
+L0028,2025-03-02T03:20:33,10.52.110.189,WARN,billing,upload,"Closed upload on /v1/accounts via east pool, HTTP 200",0,37,23.01,38.46,191.36,128.38,200,Suspicious Data Transfer,1
+L0029,2025-03-02T04:27:20,10.96.92.101,WARN,gateway,refresh,"Finished refresh on /v2/items via east pool, HTTP 200",0,90,92.01,68.93,299.27,12.99,200,Normal Activity,0
+L0030,2025-03-02T05:46:08,10.11.2.123,INFO,gateway,session,"Finished session on /v1/objects via west pool, HTTP 200",1,65,15.71,67.02,83.12,0.95,200,Normal Activity,0
+L0031,2025-03-02T06:05:23,10.157.103.138,INFO,worker,sync,"Handled sync on /v3/tokens via local pool, HTTP 200",4,14,12.36,55.33,129.73,3.71,200,Normal Activity,0
+L0032,2025-03-02T07:31:15,10.229.186.26,INFO,gateway,refresh,"Completed refresh on /v1/objects via east pool, HTTP 302",0,37,60.21,45.84,82.16,6.97,302,Normal Activity,0
+L0033,2025-03-02T08:23:05,10.227.0.198,INFO,identity,query,"Handled query on /v1/items via local pool, HTTP 200",1,19,37.51,54.17,68.04,7.81,200,Normal Activity,0
+L0034,2025-03-02T09:19:42,10.234.155.19,INFO,billing,session,"Handled session on /v2/reports via east pool, HTTP 429",3,269,88.32,66.81,285.8,8.67,429,Excessive Requests,1
+L0035,2025-03-02T10:27:54,10.13.192.162,INFO,worker,sync,"Handled sync on /v3/tokens via central pool, HTTP 404",0,39,51.56,16.29,212.86,0.08,404,Normal Activity,0
+L0036,2025-03-02T11:47:37,10.243.134.88,WARN,gateway,refresh,"Recorded refresh on /v3/items via west pool, HTTP 403",5,86,44.75,66.4,242.86,1.73,403,Unauthorized Access,1
+L0037,2025-03-02T12:33:20,10.184.150.130,ERROR,identity,sync,"Finished sync on /v1/reports via central pool, HTTP 404",0,73,61.2,41.22,236.78,3.9,404,Normal Activity,0
+L0038,2025-03-02T13:43:30,10.220.192.63,INFO,worker,dispatch,"Processed dispatch on /v4/profiles via local pool, HTTP 204",1,57,40.39,55.79,301.07,5.66,204,Normal Activity,0
+L0039,2025-03-02T14:54:47,10.82.183.248,INFO,catalog,dispatch,"Processed dispatch on /v1/orders via central pool, HTTP 204",0,38,38.18,64.09,191.45,5.86,204,Normal Activity,0
+L0040,2025-03-02T15:31:10,10.190.255.195,WARN,billing,query,"Completed query on /v1/reports via local pool, HTTP 200",4,50,45.05,89.77,396.61,1.8,200,Memory Overload,1
+L0041,2025-03-02T16:13:59,10.179.198.154,INFO,billing,dispatch,"Handled dispatch on /v1/tokens via east pool, HTTP 403",2,45,93.45,76.66,432.79,12.28,403,Unauthorized Access,1
+L0042,2025-03-02T17:06:56,10.45.39.108,INFO,worker,sync,"Handled sync on /v3/jobs via local pool, HTTP 200",2,210,43.87,56.34,347.21,81.32,200,Excessive Requests,1
+L0043,2025-03-02T18:30:23,10.201.174.212,INFO,storage,sync,"Closed sync on /v2/tokens via west pool, HTTP 200",1,73,45.98,45.88,351.12,23.12,200,Normal Activity,0
+L0044,2025-03-02T19:54:21,10.111.217.197,INFO,catalog,refresh,"Handled refresh on /v1/profiles via east pool, HTTP 200",1,120,81.14,61.63,100.54,5.24,200,Normal Activity,0
+L0045,2025-03-02T20:05:55,10.192.182.119,INFO,gateway,query,"Closed query on /v3/profiles via central pool, HTTP 200",1,121,38.45,49.42,31.35,1.36,200,Normal Activity,0
+L0046,2025-03-02T21:18:32,10.1.145.190,INFO,billing,refresh,"Completed refresh on /v3/orders via west pool, HTTP 403",7,15,21.22,48.65,108.93,1.19,403,Unauthorized Access,1
+L0047,2025-03-02T22:33:03,10.80.115.144,INFO,storage,dispatch,"Processed dispatch on /v1/profiles via central pool, HTTP 200",0,697,81.44,69.57,145.76,1.33,200,Excessive Requests,1
+L0048,2025-03-02T23:38:21,10.50.77.173,INFO,catalog,sync,"Processed sync on /v2/objects via central pool, HTTP 200",0,55,27.94,55.64,1949.61,10.25,200,Abnormal Response Time,1
+L0049,2025-03-03T00:01:37,10.246.193.27,INFO,billing,refresh,"Finished refresh on /v4/items via east pool, HTTP 401",6,13,23.58,52.42,98.46,1.3,401,Failed Authentication,1
+L0050,2025-03-03T01:49:11,10.203.149.120,WARN,identity,upload,"Completed upload on /v2/objects via local pool, HTTP 500",1,84,33.11,65.62,281.92,2.53,500,Normal Activity,0
+L0051,2025-03-03T02:07:40,10.248.145.98,WARN,catalog,sync,"Closed sync on /v2/orders via west pool, HTTP 201",0,80,74.11,77.44,1791.72,32.46,201,Abnormal Response Time,1
+L0052,2025-03-03T03:27:42,10.46.152.27,INFO,storage,query,"Recorded query on /v4/tokens via local pool, HTTP 200",1,50,36.27,68.26,159.12,124.76,200,Suspicious Data Transfer,1
+L0053,2025-03-03T04:40:08,10.145.201.238,WARN,identity,sync,"Processed sync on /v1/objects via west pool, HTTP 200",1,190,53.91,72.52,156.85,7.69,200,Normal Activity,0
+L0054,2025-03-03T05:19:50,10.148.95.30,ERROR,worker,query,"Completed query on /v4/accounts via local pool, HTTP 429",0,153,55.93,57.19,108.33,2.6,429,Normal Activity,0
+L0055,2025-03-03T06:06:03,10.16.6.239,INFO,gateway,query,"Closed query on /v4/orders via central pool, HTTP 200",0,88,45.74,25.18,1619.0,20.12,200,Abnormal Response Time,1
+L0056,2025-03-03T07:31:13,10.131.242.51,INFO,storage,query,"Finished query on /v1/orders via east pool, HTTP 200",0,54,14.5,35.27,90.85,0.4,200,Normal Activity,0
+L0057,2025-03-03T08:24:17,10.139.77.133,ERROR,billing,upload,"Recorded upload on /v3/items via east pool, HTTP 200",0,164,55.03,67.51,1129.3,3.78,200,Normal Activity,0
+L0058,2025-03-03T09:54:10,10.131.73.51,INFO,identity,upload,"Processed upload on /v1/orders via local pool, HTTP 200",1,57,19.55,57.91,522.25,6.12,200,Normal Activity,0
+L0059,2025-03-03T10:57:51,10.71.92.50,WARN,catalog,sync,"Finished sync on /v2/objects via local pool, HTTP 403",3,156,72.97,44.42,405.67,10.77,403,Normal Activity,0
+L0060,2025-03-03T11:23:29,10.10.60.144,INFO,billing,refresh,"Recorded refresh on /v4/reports via local pool, HTTP 200",0,35,62.12,52.17,138.28,33.94,200,Normal Activity,0
+L0061,2025-03-03T12:02:56,10.120.57.104,ERROR,storage,upload,"Handled upload on /v1/orders via east pool, HTTP 400",0,30,31.46,63.09,166.31,7.65,400,Normal Activity,0
+L0062,2025-03-03T13:26:16,10.150.127.135,INFO,catalog,upload,"Closed upload on /v1/profiles via local pool, HTTP 200",1,64,50.21,59.84,266.17,27.93,200,Normal Activity,0
+L0063,2025-03-03T14:31:10,10.72.121.183,INFO,storage,upload,"Handled upload on /v4/objects via west pool, HTTP 200",0,33,0.0,36.87,316.68,1.89,200,Normal Activity,0
+L0064,2025-03-03T15:03:37,10.94.129.12,WARN,catalog,sync,"Recorded sync on /v4/objects via central pool, HTTP 204",0,50,42.28,79.62,161.29,62.4,204,Normal Activity,0
+L0065,2025-03-03T16:44:11,10.48.226.185,INFO,identity,query,"Finished query on /v3/orders via west pool, HTTP 200",1,11,0.0,45.65,211.08,2.32,200,Normal Activity,0
+L0066,2025-03-03T17:45:37,10.27.208.53,INFO,billing,sync,"Processed sync on /v3/tokens via central pool, HTTP 201",0,35,65.6,42.0,239.53,6.74,201,Normal Activity,0
+L0067,2025-03-03T18:26:53,10.138.195.15,INFO,catalog,query,"Completed query on /v1/orders via local pool, HTTP 200",1,24,57.97,55.09,106.76,5.6,200,Normal Activity,0
+L0068,2025-03-03T19:55:48,10.195.141.164,INFO,billing,sync,"Finished sync on /v3/objects via west pool, HTTP 200",1,58,26.48,47.74,32.95,5.3,200,Normal Activity,0
+L0069,2025-03-03T20:50:11,10.103.15.212,INFO,storage,dispatch,"Handled dispatch on /v4/jobs via local pool, HTTP 403",4,50,77.08,47.45,147.17,48.01,403,Unauthorized Access,1
+L0070,2025-03-03T21:00:11,10.188.213.214,INFO,catalog,dispatch,"Recorded dispatch on /v2/tokens via central pool, HTTP 403",3,55,47.93,47.13,89.34,3.53,403,Unauthorized Access,1
+L0071,2025-03-03T22:12:47,10.111.122.189,INFO,identity,query,"Processed query on /v2/profiles via central pool, HTTP 200",0,85,7.9,60.08,344.52,3.47,200,Normal Activity,0
+L0072,2025-03-03T23:51:42,10.49.203.54,INFO,identity,query,"Finished query on /v2/objects via east pool, HTTP 200",1,26,47.14,59.94,175.73,4.92,200,Normal Activity,0
+L0073,2025-03-04T00:54:27,10.41.53.100,INFO,gateway,session,"Closed session on /v4/jobs via west pool, HTTP 401",0,46,34.74,51.33,138.68,1.65,401,Normal Activity,0
+L0074,2025-03-04T01:55:02,10.11.210.41,INFO,gateway,upload,"Processed upload on /v3/accounts via local pool, HTTP 302",1,15,76.88,69.31,900.28,1.67,302,High CPU Usage,1
+L0075,2025-03-04T02:44:57,10.2.184.207,INFO,catalog,query,"Finished query on /v4/tokens via west pool, HTTP 204",2,56,14.06,52.06,117.81,12.21,204,Normal Activity,0
+L0076,2025-03-04T03:55:04,10.53.86.60,WARN,billing,upload,"Closed upload on /v4/orders via east pool, HTTP 302",1,53,67.61,99.27,733.48,4.9,302,Normal Activity,0
+L0077,2025-03-04T04:36:22,10.92.191.137,INFO,worker,sync,"Finished sync on /v1/reports via local pool, HTTP 200",0,51,42.52,36.91,81.36,126.94,200,Suspicious Data Transfer,1
+L0078,2025-03-04T05:15:27,10.31.115.16,WARN,billing,dispatch,"Completed dispatch on /v2/accounts via east pool, HTTP 429",0,19,7.81,49.69,68.84,31.79,429,Normal Activity,0
+L0079,2025-03-04T06:38:25,10.135.211.187,INFO,gateway,upload,"Handled upload on /v1/items via east pool, HTTP 200",3,58,79.82,31.34,478.37,5.4,200,High CPU Usage,1
+L0080,2025-03-04T07:34:48,10.204.215.176,INFO,catalog,query,"Finished query on /v1/profiles via local pool, HTTP 200",0,46,42.35,55.15,130.76,0.85,200,Normal Activity,0
+L0081,2025-03-04T08:19:48,10.236.34.84,INFO,identity,refresh,"Finished refresh on /v3/accounts via east pool, HTTP 201",1,35,41.15,64.76,130.4,14.16,201,Normal Activity,0
+L0082,2025-03-04T09:41:36,10.21.158.184,INFO,gateway,dispatch,"Completed dispatch on /v2/objects via central pool, HTTP 204",0,22,33.53,91.13,247.33,0.78,204,Memory Overload,1
+L0083,2025-03-04T10:55:40,10.150.0.165,INFO,storage,query,"Finished query on /v1/profiles via east pool, HTTP 200",1,31,10.24,64.7,169.94,2.63,200,Normal Activity,0
+L0084,2025-03-04T11:25:55,10.241.128.40,INFO,identity,dispatch,"Handled dispatch on /v4/profiles via east pool, HTTP 200",0,12,34.48,48.01,121.52,1.93,200,Normal Activity,0
+L0085,2025-03-04T12:45:21,10.77.240.112,INFO,worker,sync,"Recorded sync on /v1/jobs via local pool, HTTP 502",2,18,21.99,66.52,760.75,7.18,502,Server Errors,1
+L0086,2025-03-04T13:14:29,10.32.110.48,INFO,worker,dispatch,"Finished dispatch on /v3/objects via west pool, HTTP 201",0,28,45.32,48.79,51.29,4.51,201,Normal Activity,0
+L0087,2025-03-04T14:31:56,10.39.132.155,INFO,worker,dispatch,"Handled dispatch on /v1/items via local pool, HTTP 200",1,7,29.11,28.86,74.55,4.97,200,Normal Activity,0
+L0088,2025-03-04T15:13:43,10.244.223.126,INFO,billing,session,"Closed session on /v4/profiles via central pool, HTTP 200",0,72,47.45,50.38,117.1,2.09,200,Normal Activity,0
+L0089,2025-03-04T16:33:34,10.26.221.121,INFO,identity,refresh,"Closed refresh on /v1/profiles via central pool, HTTP 201",0,207,36.88,79.62,716.46,5.06,201,Normal Activity,0
+L0090,2025-03-04T17:37:15,10.195.183.247,ERROR,storage,refresh,"Completed refresh on /v4/accounts via east pool, HTTP 404",1,17,9.98,16.04,102.23,1.04,404,Normal Activity,0
+L0091,2025-03-04T18:11:46,10.237.248.34,INFO,storage,sync,"Closed sync on /v2/accounts via central pool, HTTP 200",5,46,43.24,7.92,265.99,0.1,200,Failed Authentication,1
+L0092,2025-03-04T19:43:59,10.192.35.73,INFO,catalog,query,"Handled query on /v4/objects via west pool, HTTP 200",7,96,25.02,56.28,107.01,23.79,200,Failed Authentication,1
+L0093,2025-03-04T20:30:41,10.35.53.113,INFO,billing,session,"Handled session on /v2/accounts via west pool, HTTP 200",1,40,19.41,62.48,51.88,2.28,200,Normal Activity,0
+L0094,2025-03-04T21:41:24,10.135.52.151,INFO,billing,dispatch,"Closed dispatch on /v4/items via west pool, HTTP 200",0,33,42.08,76.87,53.85,8.61,200,Normal Activity,0
+L0095,2025-03-04T22:08:41,10.251.188.11,INFO,gateway,refresh,"Recorded refresh on /v4/orders via local pool, HTTP 302",0,29,32.28,37.54,207.89,8.0,302,Normal Activity,0
+L0096,2025-03-04T23:21:59,10.242.252.68,INFO,billing,session,"Handled session on /v3/profiles via east pool, HTTP 200",0,61,25.3,74.19,159.64,1.42,200,Normal Activity,0
+L0097,2025-03-05T00:47:19,10.47.180.77,INFO,storage,query,"Recorded query on /v1/reports via local pool, HTTP 200",1,50,43.36,49.92,69.11,3.59,200,Normal Activity,0
+L0098,2025-03-05T01:11:59,10.54.10.229,INFO,gateway,session,"Completed session on /v2/items via central pool, HTTP 204",0,73,36.85,69.86,76.77,5.87,204,Normal Activity,0
+L0099,2025-03-05T02:25:45,10.237.154.68,INFO,billing,sync,"Recorded sync on /v1/orders via east pool, HTTP 200",5,27,69.98,100.0,245.16,10.47,200,Normal Activity,0
+L0100,2025-03-05T03:15:31,10.253.89.236,INFO,gateway,query,"Processed query on /v3/orders via local pool, HTTP 200",0,7,23.34,44.54,38.46,2.22,200,Normal Activity,0
+L0101,2025-03-05T04:02:41,10.70.167.34,INFO,worker,upload,"Finished upload on /v1/tokens via east pool, HTTP 502",1,25,45.34,53.99,790.13,3.89,502,Server Errors,1
+L0102,2025-03-05T05:02:03,10.220.228.233,INFO,worker,sync,"Handled sync on /v2/reports via east pool, HTTP 200",0,29,62.34,38.1,77.62,4.58,200,Normal Activity,0
+L0103,2025-03-05T06:25:33,10.148.214.43,INFO,catalog,upload,"Handled upload on /v4/tokens via west pool, HTTP 200",0,56,36.16,60.39,173.82,6.26,200,Normal Activity,0
+L0104,2025-03-05T07:08:31,10.47.66.83,INFO,storage,sync,"Completed sync on /v2/orders via local pool, HTTP 401",4,82,50.84,74.62,150.38,3.11,401,Failed Authentication,1
+L0105,2025-03-05T08:07:14,10.106.78.49,INFO,storage,query,"Finished query on /v3/jobs via west pool, HTTP 404",1,35,42.11,47.2,458.34,10.67,404,Normal Activity,0
+L0106,2025-03-05T09:33:03,10.94.222.137,ERROR,worker,sync,"Handled sync on /v4/tokens via west pool, HTTP 404",0,61,51.69,63.86,116.18,42.69,404,Normal Activity,0
+L0107,2025-03-05T10:28:02,10.247.76.133,INFO,identity,session,"Finished session on /v2/orders via central pool, HTTP 200",0,17,33.35,49.97,1214.8,2.29,200,Abnormal Response Time,1
+L0108,2025-03-05T11:07:22,10.161.237.156,INFO,worker,session,"Closed session on /v3/tokens via local pool, HTTP 200",0,76,40.87,69.57,338.92,20.0,200,Normal Activity,0
+L0109,2025-03-05T12:26:46,10.227.182.195,INFO,catalog,query,"Processed query on /v2/jobs via east pool, HTTP 200",0,16,38.01,50.76,172.67,32.68,200,Normal Activity,0
+L0110,2025-03-05T13:04:59,10.124.223.111,WARN,identity,query,"Closed query on /v1/profiles via west pool, HTTP 200",1,85,26.75,33.05,260.4,6.17,200,Normal Activity,0
+L0111,2025-03-05T14:05:32,10.235.215.9,INFO,identity,session,"Closed session on /v3/tokens via west pool, HTTP 200",0,58,64.01,65.37,31.25,1.95,200,Normal Activity,0
+L0112,2025-03-05T15:57:10,10.176.53.221,INFO,gateway,query,"Handled query on /v1/jobs via west pool, HTTP 201",0,98,51.97,17.16,74.24,41.57,201,Normal Activity,0
+L0113,2025-03-05T16:49:56,10.196.109.73,INFO,storage,upload,"Closed upload on /v3/profiles via west pool, HTTP 403",6,23,60.83,78.75,469.94,3.74,403,Failed Authentication,1
+L0114,2025-03-05T17:47:43,10.109.83.177,INFO,gateway,sync,"Finished sync on /v2/accounts via west pool, HTTP 204",1,90,84.95,74.14,491.67,11.96,204,Normal Activity,0
+L0115,2025-03-05T18:18:19,10.27.18.216,INFO,identity,upload,"Processed upload on /v3/items via west pool, HTTP 200",1,10,67.4,90.05,505.29,4.91,200,Memory Overload,1
+L0116,2025-03-05T19:35:31,10.63.134.142,ERROR,catalog,sync,"Completed sync on /v1/objects via local pool, HTTP 500",0,11,37.89,64.84,510.17,3.1,500,Server Errors,1
+L0117,2025-03-05T20:44:46,10.192.195.213,INFO,worker,upload,"Closed upload on /v1/items via east pool, HTTP 200",0,457,99.42,50.7,170.78,11.16,200,Excessive Requests,1
+L0118,2025-03-05T21:05:48,10.171.193.97,WARN,gateway,refresh,"Processed refresh on /v2/jobs via west pool, HTTP 200",1,8,47.17,42.38,136.5,3.2,200,Normal Activity,0
+L0119,2025-03-05T22:59:51,10.151.75.87,ERROR,identity,upload,"Closed upload on /v4/objects via central pool, HTTP 401",12,20,55.71,48.22,82.6,3.31,401,Failed Authentication,1
+L0120,2025-03-05T23:43:37,10.208.218.98,INFO,billing,upload,"Handled upload on /v1/profiles via west pool, HTTP 404",0,6,12.91,58.08,51.95,1.79,404,Normal Activity,0
+L0121,2025-03-06T00:50:10,10.216.13.153,INFO,catalog,upload,"Finished upload on /v2/tokens via central pool, HTTP 200",11,17,36.88,61.27,99.75,2.99,200,Failed Authentication,1
+L0122,2025-03-06T01:56:25,10.101.144.206,INFO,worker,refresh,"Completed refresh on /v1/profiles via west pool, HTTP 401",0,25,35.33,62.32,74.59,0.38,401,Normal Activity,0
+L0123,2025-03-06T02:22:05,10.36.96.84,INFO,gateway,upload,"Completed upload on /v4/accounts via east pool, HTTP 201",0,33,36.25,59.72,224.55,1.5,201,Normal Activity,0
+L0124,2025-03-06T03:00:44,10.140.177.253,INFO,gateway,refresh,"Closed refresh on /v2/reports via west pool, HTTP 200",0,45,55.31,73.37,1340.02,9.5,200,Abnormal Response Time,1
+L0125,2025-03-06T04:01:30,10.168.142.163,INFO,billing,refresh,"Handled refresh on /v1/reports via west pool, HTTP 200",0,91,53.49,74.04,305.9,23.89,200,Normal Activity,0
+L0126,2025-03-06T05:45:03,10.22.103.218,INFO,worker,sync,"Processed sync on /v2/profiles via east pool, HTTP 200",0,169,31.41,63.47,818.21,42.89,200,Suspicious Data Transfer,1
+L0127,2025-03-06T06:46:03,10.235.209.135,INFO,catalog,refresh,"Handled refresh on /v4/orders via west pool, HTTP 200",5,42,61.33,44.05,49.96,8.45,200,Normal Activity,0
+L0128,2025-03-06T07:29:34,10.50.182.183,WARN,billing,refresh,"Processed refresh on /v2/profiles via local pool, HTTP 401",11,40,13.69,69.87,458.98,24.4,401,Failed Authentication,1
+L0129,2025-03-06T08:49:34,10.27.195.58,ERROR,catalog,query,"Finished query on /v3/objects via central pool, HTTP 400",2,67,84.42,58.88,824.35,6.53,400,High CPU Usage,1
+L0130,2025-03-06T09:18:53,10.57.128.31,WARN,identity,sync,"Finished sync on /v3/objects via west pool, HTTP 503",0,49,60.9,41.73,519.51,3.15,503,Server Errors,1
+L0131,2025-03-06T10:28:19,10.99.97.16,INFO,identity,query,"Finished query on /v4/accounts via east pool, HTTP 204",0,94,23.56,39.27,340.14,3.76,204,Normal Activity,0
+L0132,2025-03-06T11:52:32,10.142.164.204,WARN,storage,upload,"Processed upload on /v1/profiles via west pool, HTTP 400",0,142,50.27,61.13,340.31,3.36,400,Normal Activity,0
+L0133,2025-03-06T12:58:19,10.215.200.79,INFO,catalog,sync,"Finished sync on /v3/profiles via west pool, HTTP 200",0,9,51.95,34.97,104.29,1.39,200,Normal Activity,0
+L0134,2025-03-06T13:08:11,10.136.44.55,INFO,gateway,refresh,"Completed refresh on /v4/items via west pool, HTTP 200",0,32,38.29,42.62,211.85,16.77,200,Normal Activity,0
+L0135,2025-03-06T14:45:53,10.134.111.166,WARN,catalog,refresh,"Closed refresh on /v3/accounts via central pool, HTTP 200",1,425,48.18,64.94,59.68,4.64,200,Excessive Requests,1
+L0136,2025-03-06T15:45:03,10.166.142.131,INFO,worker,query,"Closed query on /v3/accounts via west pool, HTTP 302",1,30,65.8,78.46,226.31,4.71,302,Normal Activity,0
+L0137,2025-03-06T16:06:05,10.146.187.203,WARN,storage,session,"Processed session on /v2/profiles via central pool, HTTP 401",13,90,27.4,58.76,385.59,0.64,401,Failed Authentication,1
+L0138,2025-03-06T17:11:01,10.249.251.236,INFO,catalog,dispatch,"Recorded dispatch on /v4/items via local pool, HTTP 200",0,34,49.83,56.72,96.94,0.57,200,Normal Activity,0
+L0139,2025-03-06T18:44:20,10.97.110.139,INFO,storage,sync,"Recorded sync on /v4/items via east pool, HTTP 201",1,43,41.68,36.61,672.75,14.35,201,Normal Activity,0
+L0140,2025-03-06T19:26:17,10.245.110.51,INFO,storage,dispatch,"Processed dispatch on /v3/reports via west pool, HTTP 200",0,50,67.57,81.96,314.44,8.21,200,Normal Activity,0
+L0141,2025-03-06T20:44:52,10.110.63.235,INFO,catalog,refresh,"Completed refresh on /v1/objects via east pool, HTTP 201",0,51,32.58,58.44,78.74,2.42,201,Normal Activity,0
+L0142,2025-03-06T21:07:06,10.181.32.50,INFO,billing,session,"Finished session on /v1/reports via west pool, HTTP 200",0,28,29.29,42.45,121.76,1.75,200,Normal Activity,0
+L0143,2025-03-06T22:08:47,10.166.76.246,INFO,worker,sync,"Completed sync on /v3/objects via west pool, HTTP 502",0,286,36.63,100.0,483.11,24.92,502,Server Errors,1
+L0144,2025-03-06T23:35:34,10.1.223.41,INFO,gateway,query,"Closed query on /v3/tokens via local pool, HTTP 200",0,38,34.33,52.91,121.46,12.9,200,Normal Activity,0
+L0145,2025-03-07T00:07:14,10.21.234.63,INFO,catalog,dispatch,"Finished dispatch on /v3/jobs via west pool, HTTP 201",0,13,43.34,36.91,2594.57,0.86,201,Abnormal Response Time,1
+L0146,2025-03-07T01:39:23,10.40.134.3,WARN,gateway,dispatch,"Recorded dispatch on /v3/profiles via west pool, HTTP 302",3,8,9.73,25.42,95.56,2.31,302,Normal Activity,0
+L0147,2025-03-07T02:19:30,10.238.239.129,INFO,identity,query,"Recorded query on /v2/orders via east pool, HTTP 200",0,23,41.38,99.13,462.82,3.43,200,Memory Overload,1
+L0148,2025-03-07T03:24:01,10.156.154.201,INFO,catalog,upload,"Recorded upload on /v1/reports via east pool, HTTP 200",0,40,79.19,59.34,36.95,7.47,200,Normal Activity,0
+L0149,2025-03-07T04:55:41,10.28.84.21,INFO,catalog,sync,"Closed sync on /v3/jobs via central pool, HTTP 200",2,101,57.31,43.28,159.08,2.56,200,Normal Activity,0
+L0150,2025-03-07T05:45:29,10.80.106.36,INFO,catalog,refresh,"Finished refresh on /v1/items via central pool, HTTP 200",1,37,43.41,75.05,181.61,8.01,200,Normal Activity,0
+L0151,2025-03-07T06:23:22,10.195.113.114,INFO,identity,upload,"Finished upload on /v3/profiles via local pool, HTTP 200",2,41,64.02,74.87,165.49,9.13,200,Normal Activity,0
+L0152,2025-03-07T07:23:20,10.69.58.152,INFO,catalog,query,"Handled query on /v3/tokens via east pool, HTTP 201",1,16,26.21,35.7,482.75,2.15,201,Normal Activity,0
+L0153,2025-03-07T08:48:08,10.63.168.77,WARN,catalog,query,"Processed query on /v1/profiles via east pool, HTTP 403",11,77,99.14,61.22,146.09,2.05,403,Failed Authentication,1
+L0154,2025-03-07T09:46:51,10.50.13.244,INFO,billing,session,"Processed session on /v1/reports via local pool, HTTP 200",3,223,53.24,47.12,323.11,6.45,200,Excessive Requests,1
+L0155,2025-03-07T10:42:22,10.172.207.69,INFO,catalog,sync,"Recorded sync on /v4/profiles via east pool, HTTP 204",0,61,22.23,59.2,308.64,6.66,204,Normal Activity,0
+L0156,2025-03-07T11:59:51,10.70.184.129,WARN,identity,upload,"Recorded upload on /v1/items via central pool, HTTP 500",0,73,62.56,78.81,946.42,1.76,500,Server Errors,1
+L0157,2025-03-07T12:45:39,10.76.90.206,WARN,identity,query,"Finished query on /v3/items via east pool, HTTP 204",2,120,65.55,74.83,391.71,17.59,204,Normal Activity,0
+L0158,2025-03-07T13:07:25,10.44.181.143,INFO,catalog,refresh,"Processed refresh on /v3/reports via central pool, HTTP 200",4,19,41.54,43.95,91.94,7.59,200,Normal Activity,0
+L0159,2025-03-07T14:59:04,10.74.49.155,INFO,gateway,upload,"Handled upload on /v2/profiles via central pool, HTTP 200",2,22,44.32,61.61,102.04,2.84,200,Normal Activity,0
+L0160,2025-03-07T15:01:36,10.251.24.160,INFO,gateway,session,"Processed session on /v1/items via east pool, HTTP 201",3,15,39.27,51.0,184.5,5.32,201,Normal Activity,0
+L0161,2025-03-07T16:21:06,10.251.173.119,INFO,identity,dispatch,"Processed dispatch on /v4/profiles via local pool, HTTP 200",0,91,86.28,60.88,1742.81,4.84,200,Normal Activity,0
+L0162,2025-03-07T17:11:41,10.182.235.200,INFO,catalog,query,"Recorded query on /v3/reports via local pool, HTTP 429",0,29,29.1,91.33,118.24,0.77,429,Normal Activity,0
+L0163,2025-03-07T18:17:59,10.40.178.76,INFO,identity,refresh,"Processed refresh on /v1/items via east pool, HTTP 400",3,56,40.95,59.17,104.3,5.92,400,Normal Activity,0
+L0164,2025-03-07T19:04:18,10.36.82.243,INFO,storage,dispatch,"Processed dispatch on /v3/objects via west pool, HTTP 201",1,16,16.32,40.64,140.62,0.96,201,Normal Activity,0
+L0165,2025-03-07T20:06:18,10.60.124.3,INFO,storage,dispatch,"Closed dispatch on /v2/accounts via central pool, HTTP 200",0,53,44.36,66.55,90.6,3.7,200,Normal Activity,0
+L0166,2025-03-07T21:57:58,10.139.201.157,INFO,storage,session,"Completed session on /v3/tokens via local pool, HTTP 200",2,136,32.43,59.25,100.78,1.53,200,Excessive Requests,1
+L0167,2025-03-07T22:26:11,10.177.6.21,WARN,storage,query,"Handled query on /v2/reports via west pool, HTTP 401",12,30,70.82,50.34,238.08,7.75,401,Failed Authentication,1
+L0168,2025-03-07T23:14:33,10.84.100.227,INFO,catalog,dispatch,"Handled dispatch on /v4/accounts via local pool, HTTP 200",1,46,55.69,69.66,116.94,11.26,200,Normal Activity,0
+L0169,2025-03-08T00:01:58,10.84.165.102,INFO,gateway,query,"Closed query on /v3/orders via central pool, HTTP 200",1,11,99.07,10.13,290.62,1.21,200,High CPU Usage,1
+L0170,2025-03-08T01:08:06,10.170.142.132,ERROR,gateway,query,"Handled query on /v4/tokens via west pool, HTTP 404",0,52,28.23,59.73,172.64,3.11,404,Normal Activity,0
+L0171,2025-03-08T02:12:09,10.133.127.231,WARN,catalog,upload,"Handled upload on /v2/accounts via local pool, HTTP 401",7,23,23.8,55.99,95.13,3.15,401,Failed Authentication,1
+L0172,2025-03-08T03:02:59,10.14.16.216,INFO,worker,sync,"Recorded sync on /v3/items via local pool, HTTP 200",0,29,35.89,49.12,31.96,2.0,200,Normal Activity,0
+L0173,2025-03-08T04:16:59,10.152.152.81,INFO,worker,query,"Finished query on /v1/orders via west pool, HTTP 200",12,22,30.96,45.74,135.32,0.82,200,Failed Authentication,1
+L0174,2025-03-08T05:15:50,10.162.200.76,WARN,storage,session,"Handled session on /v4/items via east pool, HTTP 400",0,69,12.28,47.99,90.44,110.72,400,Suspicious Data Transfer,1
+L0175,2025-03-08T06:56:15,10.119.104.96,WARN,catalog,sync,"Recorded sync on /v3/objects via local pool, HTTP 201",1,46,61.14,86.56,242.99,3.35,201,Memory Overload,1
+L0176,2025-03-08T07:33:09,10.75.150.253,INFO,identity,dispatch,"Closed dispatch on /v2/profiles via central pool, HTTP 204",1,12,32.23,58.5,243.27,1.67,204,Normal Activity,0
+L0177,2025-03-08T08:00:08,10.109.207.156,INFO,worker,dispatch,"Handled dispatch on /v2/accounts via central pool, HTTP 201",1,5,20.92,32.43,33.9,1.81,201,Normal Activity,0
+L0178,2025-03-08T09:40:52,10.152.97.204,INFO,storage,refresh,"Recorded refresh on /v1/tokens via local pool, HTTP 200",0,172,61.46,36.73,468.93,3.44,200,Normal Activity,0
+L0179,2025-03-08T10:30:21,10.59.77.87,INFO,storage,query,"Closed query on /v1/accounts via local pool, HTTP 200",0,77,33.63,46.11,261.26,1.93,200,Normal Activity,0
+L0180,2025-03-08T11:53:19,10.109.131.133,INFO,worker,sync,"Recorded sync on /v3/reports via central pool, HTTP 200",3,62,44.89,99.57,282.03,9.48,200,Memory Overload,1
+L0181,2025-03-08T12:42:39,10.35.209.108,INFO,worker,sync,"Processed sync on /v2/orders via central pool, HTTP 302",1,33,57.43,68.79,373.5,10.69,302,Normal Activity,0
+L0182,2025-03-08T13:15:24,10.145.222.189,ERROR,billing,session,"Processed session on /v4/items via west pool, HTTP 400",4,125,50.34,71.35,172.54,25.94,400,Normal Activity,0
+L0183,2025-03-08T14:52:58,10.157.3.227,INFO,identity,sync,"Recorded sync on /v3/objects via west pool, HTTP 429",0,229,72.07,57.01,167.83,9.63,429,Excessive Requests,1
+L0184,2025-03-08T15:54:59,10.48.51.28,ERROR,storage,query,"Closed query on /v1/reports via central pool, HTTP 401",0,93,93.82,60.1,409.09,10.55,401,High CPU Usage,1
+L0185,2025-03-08T16:45:13,10.193.71.89,INFO,worker,refresh,"Processed refresh on /v3/objects via east pool, HTTP 200",0,77,22.75,32.33,239.89,40.32,200,Suspicious Data Transfer,1
+L0186,2025-03-08T17:14:12,10.232.122.227,WARN,billing,refresh,"Handled refresh on /v4/profiles via east pool, HTTP 200",0,207,69.67,49.39,325.52,17.97,200,Normal Activity,0
+L0187,2025-03-08T18:14:45,10.152.89.95,INFO,catalog,sync,"Handled sync on /v1/profiles via local pool, HTTP 200",7,41,61.16,45.4,92.65,3.34,200,Failed Authentication,1
+L0188,2025-03-08T19:57:08,10.107.146.251,INFO,gateway,sync,"Closed sync on /v1/reports via east pool, HTTP 200",0,78,71.94,43.6,661.34,17.26,200,Normal Activity,0
+L0189,2025-03-08T20:41:03,10.42.163.144,ERROR,billing,dispatch,"Closed dispatch on /v2/reports via central pool, HTTP 401",2,43,31.04,53.99,76.42,1.16,401,Normal Activity,0
+L0190,2025-03-08T21:30:53,10.203.112.164,WARN,identity,query,"Finished query on /v4/jobs via local pool, HTTP 201",3,23,50.18,48.0,38.27,0.44,201,Normal Activity,0
+L0191,2025-03-08T22:12:40,10.123.66.72,INFO,gateway,dispatch,"Recorded dispatch on /v2/objects via west pool, HTTP 200",0,69,89.65,86.8,249.95,5.23,200,High CPU Usage,1
+L0192,2025-03-08T23:16:41,10.169.209.120,INFO,storage,upload,"Finished upload on /v3/reports via west pool, HTTP 200",1,76,17.87,40.16,699.25,1.58,200,Normal Activity,0
+L0193,2025-03-09T00:47:32,10.3.56.175,WARN,storage,session,"Completed session on /v3/orders via central pool, HTTP 200",1,265,83.38,74.81,88.53,2.71,200,Normal Activity,0
+L0194,2025-03-09T01:19:29,10.115.170.201,INFO,storage,query,"Processed query on /v1/items via east pool, HTTP 200",0,36,50.0,51.15,113.4,6.2,200,Normal Activity,0
+L0195,2025-03-09T02:37:46,10.27.137.142,INFO,catalog,upload,"Recorded upload on /v3/tokens via west pool, HTTP 200",0,102,65.24,59.16,489.68,6.89,200,Normal Activity,0
+L0196,2025-03-09T03:01:51,10.194.203.111,INFO,gateway,sync,"Closed sync on /v1/jobs via local pool, HTTP 200",0,51,52.4,45.13,143.15,1.15,200,Normal Activity,0
+L0197,2025-03-09T04:16:58,10.97.205.37,INFO,worker,sync,"Finished sync on /v1/accounts via west pool, HTTP 200",0,50,43.39,58.28,77.65,8.5,200,Normal Activity,0
+L0198,2025-03-09T05:26:15,10.148.255.164,INFO,worker,query,"Handled query on /v1/items via local pool, HTTP 201",2,44,29.75,66.89,276.55,18.17,201,Normal Activity,0
+L0199,2025-03-09T06:24:44,10.215.169.123,ERROR,catalog,upload,"Finished upload on /v1/orders via central pool, HTTP 500",0,136,77.72,48.66,583.15,2.73,500,High CPU Usage,1
+L0200,2025-03-09T07:30:57,10.117.225.134,WARN,gateway,sync,"Recorded sync on /v4/jobs via east pool, HTTP 400",0,91,4.31,45.76,182.68,4.1,400,Normal Activity,0
+L0201,2025-03-09T08:32:49,10.69.236.17,INFO,billing,query,"Completed query on /v2/tokens via east pool, HTTP 200",0,65,75.5,84.73,233.85,6.0,200,Normal Activity,0
+L0202,2025-03-09T09:12:26,10.204.23.92,INFO,billing,sync,"Processed sync on /v2/jobs via west pool, HTTP 200",0,89,67.99,64.52,187.71,5.96,200,Normal Activity,0
+L0203,2025-03-09T10:04:22,10.51.253.34,WARN,catalog,dispatch,"Handled dispatch on /v3/items via east pool, HTTP 200",1,34,27.84,54.85,191.18,0.66,200,Normal Activity,0
+L0204,2025-03-09T11:56:48,10.253.133.183,INFO,gateway,session,"Recorded session on /v1/reports via central pool, HTTP 200",0,98,70.31,68.56,812.01,4.6,200,Abnormal Response Time,1
+L0205,2025-03-09T12:11:49,10.120.255.224,INFO,billing,query,"Handled query on /v4/objects via east pool, HTTP 201",0,108,72.28,58.38,288.02,2.93,201,High CPU Usage,1
+L0206,2025-03-09T13:58:46,10.16.126.203,WARN,billing,query,"Processed query on /v1/accounts via central pool, HTTP 200",0,74,79.03,36.26,510.47,0.78,200,High CPU Usage,1
+L0207,2025-03-09T14:09:08,10.106.80.108,INFO,identity,dispatch,"Completed dispatch on /v1/profiles via local pool, HTTP 200",0,26,43.06,58.0,168.16,2.52,200,Normal Activity,0
+L0208,2025-03-09T15:54:08,10.136.96.11,INFO,gateway,sync,"Recorded sync on /v4/orders via local pool, HTTP 201",0,100,53.21,60.73,384.61,7.82,201,Normal Activity,0
+L0209,2025-03-09T16:49:17,10.167.212.81,WARN,identity,dispatch,"Processed dispatch on /v2/accounts via west pool, HTTP 200",0,21,20.69,29.06,419.18,1.71,200,Normal Activity,0
+L0210,2025-03-09T17:50:58,10.196.100.103,INFO,catalog,dispatch,"Closed dispatch on /v1/reports via local pool, HTTP 200",0,40,44.86,47.88,87.28,1.58,200,Normal Activity,0
+L0211,2025-03-09T18:38:49,10.76.138.6,INFO,gateway,query,"Finished query on /v4/accounts via local pool, HTTP 200",0,94,56.43,57.38,146.63,1.21,200,Normal Activity,0
+L0212,2025-03-09T19:37:01,10.112.143.120,INFO,storage,upload,"Finished upload on /v3/orders via central pool, HTTP 201",0,36,65.81,56.38,114.19,1.3,201,Normal Activity,0
+L0213,2025-03-09T20:18:21,10.179.243.140,INFO,billing,upload,"Completed upload on /v2/orders via central pool, HTTP 302",2,59,57.97,82.01,187.8,4.14,302,Normal Activity,0
+L0214,2025-03-09T21:47:53,10.194.181.44,INFO,billing,session,"Handled session on /v4/accounts via east pool, HTTP 200",2,47,21.55,47.19,212.09,7.29,200,Normal Activity,0
+L0215,2025-03-09T22:47:44,10.13.1.105,INFO,identity,sync,"Finished sync on /v3/objects via central pool, HTTP 200",1,29,38.35,54.53,262.36,3.4,200,Normal Activity,0
+L0216,2025-03-09T23:54:27,10.77.254.65,INFO,storage,sync,"Completed sync on /v3/reports via east pool, HTTP 200",1,43,44.64,66.05,278.95,2.51,200,Normal Activity,0
+L0217,2025-03-10T00:17:42,10.42.17.241,WARN,worker,dispatch,"Recorded dispatch on /v1/items via local pool, HTTP 204",0,28,56.37,63.88,138.09,2.3,204,Normal Activity,0
+L0218,2025-03-10T01:29:35,10.234.192.59,INFO,worker,session,"Handled session on /v3/accounts via east pool, HTTP 200",1,18,57.88,70.86,240.33,3.97,200,Normal Activity,0
+L0219,2025-03-10T02:11:24,10.78.3.190,INFO,identity,upload,"Processed upload on /v1/jobs via west pool, HTTP 200",0,36,57.9,48.15,115.88,17.51,200,Normal Activity,0
+L0220,2025-03-10T03:20:04,10.118.137.160,INFO,storage,query,"Finished query on /v4/objects via local pool, HTTP 204",1,35,24.02,66.81,78.73,5.28,204,Normal Activity,0
+L0221,2025-03-10T04:39:19,10.4.216.172,INFO,identity,session,"Handled session on /v3/profiles via west pool, HTTP 200",0,94,9.36,53.28,530.75,3.06,200,Normal Activity,0
+L0222,2025-03-10T05:04:14,10.120.122.33,INFO,storage,dispatch,"Handled dispatch on /v4/tokens via central pool, HTTP 200",1,23,26.77,66.11,66.96,3.8,200,Normal Activity,0
+L0223,2025-03-10T06:48:24,10.55.148.253,ERROR,gateway,upload,"Handled upload on /v4/reports via local pool, HTTP 429",0,323,55.78,51.15,24.22,1.11,429,Excessive Requests,1
+L0224,2025-03-10T07:54:09,10.89.186.4,INFO,storage,query,"Closed query on /v2/profiles via local pool, HTTP 200",0,85,35.99,79.46,107.0,7.69,200,Normal Activity,0
+L0225,2025-03-10T08:12:10,10.141.10.158,WARN,gateway,dispatch,"Finished dispatch on /v4/accounts via local pool, HTTP 201",1,123,94.82,62.58,688.96,10.64,201,High CPU Usage,1
+L0226,2025-03-10T09:40:48,10.130.149.207,INFO,gateway,query,"Handled query on /v4/reports via east pool, HTTP 200",1,45,41.77,76.79,1663.69,8.33,200,Abnormal Response Time,1
+L0227,2025-03-10T10:53:41,10.132.80.178,INFO,billing,upload,"Processed upload on /v4/jobs via local pool, HTTP 200",0,331,39.63,51.32,111.01,3.66,200,Excessive Requests,1
+L0228,2025-03-10T11:29:10,10.53.43.109,INFO,billing,refresh,"Handled refresh on /v3/profiles via local pool, HTTP 200",0,170,65.38,95.06,653.55,3.79,200,Memory Overload,1
+L0229,2025-03-10T12:43:24,10.167.12.92,INFO,storage,session,"Closed session on /v1/orders via central pool, HTTP 200",2,374,77.59,54.8,129.18,1.65,200,Excessive Requests,1
+L0230,2025-03-10T13:32:49,10.41.126.95,WARN,billing,sync,"Finished sync on /v4/orders via local pool, HTTP 200",0,74,64.31,61.59,140.95,42.86,200,Normal Activity,0
+L0231,2025-03-10T14:38:48,10.47.145.36,INFO,gateway,sync,"Recorded sync on /v3/orders via west pool, HTTP 200",0,23,17.45,36.58,82.37,1.52,200,Normal Activity,0
+L0232,2025-03-10T15:08:33,10.143.28.230,INFO,identity,query,"Handled query on /v4/reports via central pool, HTTP 200",1,277,63.68,59.42,37.28,25.63,200,Excessive Requests,1
+L0233,2025-03-10T16:27:29,10.167.106.91,INFO,identity,session,"Closed session on /v2/tokens via central pool, HTTP 200",1,32,33.14,59.37,77.36,0.33,200,Normal Activity,0
+L0234,2025-03-10T17:19:37,10.165.212.108,INFO,gateway,refresh,"Finished refresh on /v1/accounts via local pool, HTTP 201",1,112,69.93,65.46,182.74,0.8,201,Normal Activity,0
+L0235,2025-03-10T18:58:12,10.1.69.5,INFO,worker,upload,"Processed upload on /v1/reports via central pool, HTTP 200",0,23,18.79,24.35,356.71,3.12,200,Normal Activity,0
+L0236,2025-03-10T19:21:27,10.192.150.198,INFO,worker,query,"Finished query on /v2/tokens via east pool, HTTP 200",0,17,12.58,49.9,110.17,1.58,200,Normal Activity,0
+L0237,2025-03-10T20:30:56,10.12.185.246,INFO,worker,upload,"Finished upload on /v3/jobs via east pool, HTTP 200",0,15,65.24,52.66,245.85,1.73,200,Normal Activity,0
+L0238,2025-03-10T21:40:53,10.91.134.70,INFO,gateway,sync,"Completed sync on /v1/jobs via west pool, HTTP 200",7,48,34.69,27.5,94.31,0.52,200,Failed Authentication,1
+L0239,2025-03-10T22:42:18,10.253.255.62,INFO,worker,sync,"Handled sync on /v3/orders via central pool, HTTP 204",0,23,44.21,39.61,197.37,4.08,204,Normal Activity,0
+L0240,2025-03-10T23:00:34,10.20.213.125,ERROR,identity,upload,"Processed upload on /v4/orders via local pool, HTTP 401",0,41,100.0,49.65,444.72,1.63,401,High CPU Usage,1
+L0241,2025-03-11T00:35:25,10.54.33.249,WARN,gateway,upload,"Closed upload on /v2/items via east pool, HTTP 403",1,63,40.37,69.72,229.65,6.31,403,Normal Activity,0
+L0242,2025-03-11T01:52:08,10.77.18.172,INFO,billing,session,"Completed session on /v2/profiles via local pool, HTTP 401",1,18,40.09,29.9,83.91,0.28,401,Normal Activity,0
+L0243,2025-03-11T02:43:16,10.49.45.68,WARN,billing,query,"Completed query on /v2/tokens via west pool, HTTP 403",1,47,46.95,77.66,106.66,5.71,403,Normal Activity,0
+L0244,2025-03-11T03:21:56,10.69.146.253,INFO,identity,session,"Finished session on /v2/objects via east pool, HTTP 200",0,31,50.65,65.96,126.42,29.68,200,Normal Activity,0
+L0245,2025-03-11T04:41:29,10.41.21.112,INFO,identity,dispatch,"Closed dispatch on /v2/reports via west pool, HTTP 200",7,77,24.99,49.93,309.14,6.34,200,Failed Authentication,1
+L0246,2025-03-11T05:34:45,10.87.194.87,INFO,catalog,upload,"Closed upload on /v1/reports via local pool, HTTP 200",1,86,27.97,67.72,102.94,6.93,200,Normal Activity,0
+L0247,2025-03-11T06:44:13,10.250.113.194,INFO,identity,refresh,"Completed refresh on /v4/tokens via west pool, HTTP 204",1,65,63.14,62.57,87.45,0.31,204,Normal Activity,0
+L0248,2025-03-11T07:20:32,10.47.139.190,INFO,gateway,refresh,"Finished refresh on /v2/profiles via west pool, HTTP 200",1,64,62.69,54.69,104.42,7.76,200,Normal Activity,0
+L0249,2025-03-11T08:16:02,10.47.12.89,INFO,worker,upload,"Finished upload on /v3/jobs via local pool, HTTP 404",0,68,13.12,40.49,113.27,23.73,404,Normal Activity,0
+L0250,2025-03-11T09:07:52,10.49.123.207,INFO,worker,query,"Processed query on /v2/accounts via east pool, HTTP 201",0,77,73.17,60.98,103.93,9.9,201,Normal Activity,0
+L0251,2025-03-11T10:55:26,10.164.66.101,WARN,storage,dispatch,"Processed dispatch on /v1/accounts via central pool, HTTP 429",1,221,80.12,42.64,236.43,3.29,429,Excessive Requests,1
+L0252,2025-03-11T11:38:52,10.81.182.191,WARN,gateway,sync,"Completed sync on /v1/reports via local pool, HTTP 503",0,34,23.52,34.83,1725.62,1.93,503,Abnormal Response Time,1
+L0253,2025-03-11T12:21:01,10.11.80.118,INFO,gateway,refresh,"Finished refresh on /v2/profiles via east pool, HTTP 200",0,53,40.52,55.29,324.37,5.16,200,Normal Activity,0
+L0254,2025-03-11T13:28:21,10.138.231.141,INFO,catalog,query,"Processed query on /v4/jobs via central pool, HTTP 404",0,23,17.01,58.5,112.73,2.98,404,Normal Activity,0
+L0255,2025-03-11T14:21:29,10.18.103.3,INFO,catalog,query,"Processed query on /v4/jobs via local pool, HTTP 200",2,77,55.16,63.06,126.71,1.86,200,Normal Activity,0
+L0256,2025-03-11T15:49:06,10.206.81.32,INFO,gateway,session,"Processed session on /v1/orders via central pool, HTTP 204",0,31,27.32,51.21,244.83,1.98,204,Normal Activity,0
+L0257,2025-03-11T16:51:48,10.113.235.162,INFO,gateway,refresh,"Processed refresh on /v1/objects via east pool, HTTP 302",0,102,52.13,58.41,183.02,5.18,302,Normal Activity,0
+L0258,2025-03-11T17:20:57,10.216.212.28,INFO,billing,sync,"Finished sync on /v1/jobs via local pool, HTTP 200",0,80,100.0,45.92,347.01,0.77,200,High CPU Usage,1
+L0259,2025-03-11T18:06:29,10.46.226.224,INFO,catalog,dispatch,"Finished dispatch on /v4/jobs via west pool, HTTP 200",0,9,39.75,65.76,134.03,9.65,200,Normal Activity,0
+L0260,2025-03-11T19:08:32,10.235.26.104,ERROR,catalog,sync,"Closed sync on /v3/items via central pool, HTTP 404",0,28,60.19,52.56,29.08,0.08,404,Normal Activity,0
+L0261,2025-03-11T20:59:23,10.93.224.184,INFO,billing,sync,"Recorded sync on /v4/jobs via east pool, HTTP 302",1,72,87.91,71.91,463.36,1.11,302,High CPU Usage,1
+L0262,2025-03-11T21:58:58,10.60.224.250,INFO,storage,refresh,"Processed refresh on /v3/orders via central pool, HTTP 302",0,23,41.85,50.23,500.0,2.69,302,Normal Activity,0
+L0263,2025-03-11T22:37:33,10.158.159.146,INFO,gateway,sync,"Handled sync on /v1/orders via central pool, HTTP 200",0,200,11.01,27.83,205.13,3.31,200,Excessive Requests,1
+L0264,2025-03-11T23:37:35,10.51.235.64,INFO,identity,query,"Recorded query on /v1/jobs via central pool, HTTP 200",3,35,72.06,27.76,805.65,13.52,200,Abnormal Response Time,1
+L0265,2025-03-12T00:06:11,10.11.167.112,WARN,identity,query,"Closed query on /v4/jobs via east pool, HTTP 502",0,22,46.94,36.84,514.04,1.34,502,Server Errors,1
+L0266,2025-03-12T01:39:13,10.235.95.214,INFO,catalog,sync,"Recorded sync on /v3/reports via west pool, HTTP 200",0,130,42.74,73.32,236.02,0.88,200,Normal Activity,0
+L0267,2025-03-12T02:32:06,10.229.196.49,WARN,worker,query,"Recorded query on /v2/profiles via east pool, HTTP 401",0,50,76.98,72.57,259.25,1.42,401,Normal Activity,0
+L0268,2025-03-12T03:33:42,10.209.140.70,WARN,worker,sync,"Recorded sync on /v3/tokens via east pool, HTTP 500",2,90,40.69,68.84,185.12,1.07,500,Normal Activity,0
+L0269,2025-03-12T04:03:22,10.115.241.129,INFO,storage,sync,"Processed sync on /v1/objects via west pool, HTTP 201",1,17,93.84,43.7,456.34,2.53,201,High CPU Usage,1
+L0270,2025-03-12T05:35:51,10.239.212.74,INFO,worker,refresh,"Closed refresh on /v3/reports via west pool, HTTP 200",0,240,56.64,34.23,325.58,2.35,200,Normal Activity,0
+L0271,2025-03-12T06:49:02,10.42.210.74,INFO,billing,dispatch,"Closed dispatch on /v4/profiles via west pool, HTTP 200",2,17,56.87,15.23,102.57,1.91,200,Normal Activity,0
+L0272,2025-03-12T07:34:31,10.141.149.11,INFO,storage,session,"Finished session on /v4/orders via central pool, HTTP 200",2,62,12.59,50.12,85.37,1.58,200,Normal Activity,0
+L0273,2025-03-12T08:38:40,10.149.228.196,INFO,identity,upload,"Handled upload on /v2/reports via local pool, HTTP 403",6,32,11.79,46.02,151.13,0.52,403,Failed Authentication,1
+L0274,2025-03-12T09:16:36,10.156.166.79,ERROR,billing,upload,"Recorded upload on /v2/profiles via local pool, HTTP 200",0,18,70.66,73.09,464.22,5.32,200,Normal Activity,0
+L0275,2025-03-12T10:44:00,10.0.62.172,WARN,storage,sync,"Recorded sync on /v3/accounts via west pool, HTTP 401",0,48,34.06,23.29,74.98,5.32,401,Failed Authentication,1
+L0276,2025-03-12T11:20:29,10.164.5.250,INFO,worker,query,"Processed query on /v1/objects via west pool, HTTP 401",5,27,27.54,52.2,24.64,7.31,401,Unauthorized Access,1
+L0277,2025-03-12T12:03:07,10.109.123.204,INFO,billing,refresh,"Completed refresh on /v1/items via west pool, HTTP 200",3,129,35.2,50.41,68.16,50.28,200,Normal Activity,0
+L0278,2025-03-12T13:26:32,10.70.35.248,INFO,billing,session,"Closed session on /v3/objects via central pool, HTTP 204",0,43,28.44,66.38,108.93,2.89,204,Normal Activity,0
+L0279,2025-03-12T14:17:35,10.90.108.210,INFO,billing,dispatch,"Recorded dispatch on /v3/reports via local pool, HTTP 200",1,62,27.43,55.64,172.65,3.0,200,Normal Activity,0
+L0280,2025-03-12T15:25:35,10.218.220.105,WARN,billing,upload,"Recorded upload on /v4/reports via central pool, HTTP 401",0,69,38.25,64.87,149.14,0.2,401,Normal Activity,0
+L0281,2025-03-12T16:22:54,10.85.162.114,INFO,catalog,upload,"Processed upload on /v3/accounts via central pool, HTTP 200",1,251,72.1,43.11,95.76,7.12,200,Excessive Requests,1
+L0282,2025-03-12T17:32:31,10.255.150.75,INFO,worker,session,"Handled session on /v1/orders via central pool, HTTP 201",0,54,44.08,47.42,791.78,4.41,201,Normal Activity,0
+L0283,2025-03-12T18:57:43,10.37.236.153,WARN,identity,sync,"Handled sync on /v3/orders via east pool, HTTP 200",1,71,61.49,93.43,183.8,5.0,200,Memory Overload,1
+L0284,2025-03-12T19:15:10,10.222.181.148,INFO,worker,upload,"Finished upload on /v3/jobs via east pool, HTTP 204",1,10,26.17,24.92,50.37,1.63,204,Normal Activity,0
+L0285,2025-03-12T20:50:56,10.109.243.61,INFO,worker,session,"Closed session on /v4/reports via west pool, HTTP 401",5,18,74.84,67.89,404.95,8.99,401,Unauthorized Access,1
+L0286,2025-03-12T21:25:40,10.244.48.70,INFO,identity,query,"Closed query on /v4/jobs via local pool, HTTP 204",1,98,68.55,63.28,1846.85,17.73,204,Normal Activity,0
+L0287,2025-03-12T22:14:16,10.132.174.66,INFO,identity,query,"Finished query on /v1/jobs via east pool, HTTP 200",1,107,60.08,63.87,232.44,79.97,200,Suspicious Data Transfer,1
+L0288,2025-03-12T23:12:04,10.32.245.116,INFO,catalog,dispatch,"Processed dispatch on /v1/objects via west pool, HTTP 302",1,55,37.31,83.64,53.06,76.81,302,Suspicious Data Transfer,1
+L0289,2025-03-13T00:08:51,10.129.212.122,INFO,identity,sync,"Finished sync on /v1/jobs via west pool, HTTP 200",3,114,93.09,64.06,313.35,21.17,200,Normal Activity,0
+L0290,2025-03-13T01:12:15,10.157.135.45,INFO,storage,dispatch,"Completed dispatch on /v4/profiles via local pool, HTTP 200",3,47,47.99,73.95,783.24,21.32,200,Abnormal Response Time,1
+L0291,2025-03-13T02:10:41,10.174.14.33,INFO,gateway,refresh,"Completed refresh on /v4/tokens via east pool, HTTP 403",2,62,74.39,73.63,80.28,11.41,403,Unauthorized Access,1
+L0292,2025-03-13T03:55:16,10.82.117.219,INFO,identity,upload,"Recorded upload on /v4/reports via east pool, HTTP 200",2,91,33.03,57.3,299.59,0.54,200,Normal Activity,0
+L0293,2025-03-13T04:21:16,10.116.25.170,INFO,billing,sync,"Completed sync on /v3/tokens via east pool, HTTP 500",0,135,67.51,68.34,501.88,8.99,500,Server Errors,1
+L0294,2025-03-13T05:32:13,10.238.78.35,INFO,billing,dispatch,"Handled dispatch on /v4/orders via local pool, HTTP 200",0,132,65.51,40.51,139.29,1.7,200,Normal Activity,0
+L0295,2025-03-13T06:11:53,10.111.153.11,INFO,gateway,upload,"Recorded upload on /v3/accounts via east pool, HTTP 201",1,114,21.22,76.32,143.84,11.46,201,Normal Activity,0
+L0296,2025-03-13T07:33:02,10.75.38.66,WARN,worker,query,"Recorded query on /v3/orders via west pool, HTTP 200",0,145,26.91,70.99,390.59,4.42,200,Normal Activity,0
+L0297,2025-03-13T08:55:45,10.1.32.28,INFO,catalog,refresh,"Finished refresh on /v2/tokens via local pool, HTTP 401",0,39,73.21,58.09,629.64,3.61,401,Normal Activity,0
+L0298,2025-03-13T09:58:56,10.147.2.232,INFO,billing,sync,"Recorded sync on /v3/tokens via west pool, HTTP 200",2,12,34.67,67.48,132.45,2.45,200,Normal Activity,0
+L0299,2025-03-13T10:34:11,10.115.181.200,INFO,storage,sync,"Processed sync on /v1/jobs via central pool, HTTP 201",2,23,49.24,65.17,398.99,5.77,201,Normal Activity,0
+L0300,2025-03-13T11:17:12,10.158.196.21,INFO,worker,session,"Completed session on /v3/accounts via west pool, HTTP 200",0,59,59.81,62.04,218.47,128.49,200,Suspicious Data Transfer,1
+L0301,2025-03-13T12:03:32,10.13.96.68,INFO,identity,sync,"Handled sync on /v4/tokens via central pool, HTTP 204",0,86,37.19,52.82,37.75,1.55,204,Normal Activity,0
+L0302,2025-03-13T13:37:21,10.200.191.189,INFO,catalog,upload,"Closed upload on /v1/tokens via east pool, HTTP 200",0,27,47.43,59.73,169.88,7.42,200,Normal Activity,0
+L0303,2025-03-13T14:25:06,10.42.252.147,WARN,billing,query,"Recorded query on /v3/accounts via local pool, HTTP 429",1,421,62.79,46.67,243.84,4.22,429,Excessive Requests,1
+L0304,2025-03-13T15:17:13,10.149.230.170,ERROR,gateway,dispatch,"Handled dispatch on /v1/orders via east pool, HTTP 403",3,236,77.17,73.09,125.33,17.44,403,Unauthorized Access,1
+L0305,2025-03-13T16:51:14,10.102.50.131,INFO,identity,upload,"Completed upload on /v1/jobs via central pool, HTTP 201",2,46,55.95,31.83,106.22,3.69,201,Normal Activity,0
+L0306,2025-03-13T17:49:34,10.196.229.191,INFO,gateway,query,"Recorded query on /v3/reports via east pool, HTTP 200",2,39,50.69,69.23,161.69,17.5,200,Normal Activity,0
+L0307,2025-03-13T18:09:21,10.194.97.75,WARN,billing,upload,"Handled upload on /v1/reports via east pool, HTTP 200",2,188,71.71,73.82,239.65,1.99,200,Normal Activity,0
+L0308,2025-03-13T19:45:34,10.157.164.90,INFO,worker,dispatch,"Finished dispatch on /v4/reports via west pool, HTTP 200",0,401,100.0,57.91,238.39,0.64,200,Excessive Requests,1
+L0309,2025-03-13T20:49:58,10.221.132.62,ERROR,catalog,upload,"Completed upload on /v1/profiles via west pool, HTTP 204",0,62,15.72,68.75,448.43,8.81,204,Normal Activity,0
+L0310,2025-03-13T21:05:25,10.228.105.204,WARN,storage,upload,"Recorded upload on /v2/jobs via central pool, HTTP 429",0,362,38.6,66.23,229.27,2.26,429,Excessive Requests,1
+L0311,2025-03-13T22:36:18,10.107.51.85,INFO,billing,refresh,"Recorded refresh on /v2/tokens via east pool, HTTP 200",1,52,38.97,45.18,207.57,2.12,200,Normal Activity,0
+L0312,2025-03-13T23:21:02,10.159.140.59,INFO,worker,query,"Closed query on /v3/orders via west pool, HTTP 200",1,22,22.92,27.69,384.26,15.74,200,Normal Activity,0
+L0313,2025-03-14T00:05:47,10.174.254.216,WARN,worker,query,"Closed query on /v4/items via local pool, HTTP 200",0,19,41.0,48.61,83.36,0.65,200,Normal Activity,0
+L0314,2025-03-14T01:51:48,10.94.211.120,INFO,catalog,dispatch,"Completed dispatch on /v2/jobs via central pool, HTTP 201",0,40,32.94,67.58,191.23,4.35,201,Normal Activity,0
+L0315,2025-03-14T02:42:55,10.126.201.181,INFO,worker,query,"Processed query on /v1/orders via east pool, HTTP 201",0,105,44.03,50.55,40.83,6.76,201,Normal Activity,0
+L0316,2025-03-14T03:57:35,10.138.6.179,INFO,billing,refresh,"Completed refresh on /v4/items via east pool, HTTP 302",3,16,24.41,48.43,115.23,7.6,302,Normal Activity,0
+L0317,2025-03-14T04:08:18,10.203.222.62,INFO,storage,refresh,"Recorded refresh on /v4/tokens via local pool, HTTP 200",1,104,35.96,53.2,294.94,6.35,200,Normal Activity,0
+L0318,2025-03-14T05:17:34,10.5.61.145,INFO,storage,query,"Handled query on /v3/orders via east pool, HTTP 503",2,35,65.61,58.36,66.41,1.48,503,Normal Activity,0
+L0319,2025-03-14T06:23:37,10.129.117.212,INFO,catalog,refresh,"Completed refresh on /v2/orders via east pool, HTTP 200",0,15,49.05,66.89,102.72,2.22,200,Normal Activity,0
+L0320,2025-03-14T07:02:44,10.89.158.155,INFO,identity,query,"Handled query on /v2/tokens via east pool, HTTP 200",0,41,53.01,61.96,123.89,1.05,200,Normal Activity,0
+L0321,2025-03-14T08:47:57,10.173.93.145,INFO,identity,dispatch,"Recorded dispatch on /v3/orders via central pool, HTTP 200",0,29,58.43,92.93,547.46,1.88,200,Memory Overload,1
+L0322,2025-03-14T09:02:33,10.210.131.189,INFO,storage,dispatch,"Handled dispatch on /v2/reports via east pool, HTTP 200",1,36,21.92,54.84,437.8,8.17,200,Normal Activity,0
+L0323,2025-03-14T10:42:13,10.5.234.253,INFO,worker,session,"Finished session on /v2/orders via east pool, HTTP 404",0,53,54.64,63.22,368.71,35.22,404,Normal Activity,0
+L0324,2025-03-14T11:22:03,10.197.57.67,WARN,catalog,sync,"Handled sync on /v4/accounts via east pool, HTTP 403",2,59,67.4,59.34,190.34,3.93,403,Unauthorized Access,1
+L0325,2025-03-14T12:01:39,10.151.34.85,WARN,identity,sync,"Closed sync on /v2/profiles via east pool, HTTP 200",0,49,57.77,63.99,185.78,5.94,200,Normal Activity,0
+L0326,2025-03-14T13:55:06,10.175.204.133,INFO,gateway,refresh,"Recorded refresh on /v1/items via local pool, HTTP 401",0,61,57.97,50.04,151.16,5.02,401,Normal Activity,0
+L0327,2025-03-14T14:29:29,10.69.213.184,INFO,storage,refresh,"Closed refresh on /v4/profiles via central pool, HTTP 200",1,22,89.35,52.36,766.94,225.61,200,High CPU Usage,1
+L0328,2025-03-14T15:25:46,10.118.0.59,ERROR,billing,sync,"Closed sync on /v4/profiles via central pool, HTTP 429",0,72,26.49,70.49,222.76,0.96,429,Normal Activity,0
+L0329,2025-03-14T16:03:21,10.167.48.221,INFO,identity,query,"Completed query on /v4/profiles via west pool, HTTP 200",0,25,30.36,90.11,592.38,2.58,200,Memory Overload,1
+L0330,2025-03-14T17:10:59,10.53.24.140,WARN,identity,sync,"Completed sync on /v2/orders via local pool, HTTP 404",1,12,51.95,96.27,386.2,0.6,404,Memory Overload,1
+L0331,2025-03-14T18:27:04,10.143.100.200,INFO,gateway,dispatch,"Recorded dispatch on /v2/reports via west pool, HTTP 201",1,60,37.51,47.4,388.55,1.04,201,Normal Activity,0
+L0332,2025-03-14T19:25:41,10.181.159.199,INFO,gateway,dispatch,"Handled dispatch on /v2/jobs via east pool, HTTP 400",0,15,57.95,84.51,534.57,8.76,400,Normal Activity,0
+L0333,2025-03-14T20:36:39,10.73.37.215,INFO,billing,sync,"Processed sync on /v1/accounts via west pool, HTTP 200",0,56,65.57,53.74,340.34,4.65,200,Normal Activity,0
+L0334,2025-03-14T21:40:38,10.70.144.12,INFO,storage,sync,"Finished sync on /v1/objects via local pool, HTTP 200",0,81,32.1,40.94,153.54,6.39,200,Normal Activity,0
+L0335,2025-03-14T22:08:45,10.21.214.127,INFO,gateway,session,"Recorded session on /v3/objects via local pool, HTTP 400",0,9,76.76,43.12,640.15,0.85,400,Normal Activity,0
+L0336,2025-03-14T23:33:57,10.243.123.182,WARN,storage,upload,"Completed upload on /v1/jobs via local pool, HTTP 200",4,21,40.05,49.49,220.33,13.55,200,Normal Activity,0
+L0337,2025-03-15T00:14:43,10.100.186.169,INFO,storage,refresh,"Closed refresh on /v1/items via east pool, HTTP 200",1,35,42.32,42.99,184.86,17.95,200,Normal Activity,0
+L0338,2025-03-15T01:12:36,10.33.29.203,ERROR,catalog,upload,"Completed upload on /v3/reports via local pool, HTTP 403",11,118,45.03,56.94,195.62,13.16,403,Failed Authentication,1
+L0339,2025-03-15T02:18:58,10.39.35.176,INFO,catalog,query,"Completed query on /v4/items via local pool, HTTP 200",1,24,4.37,68.9,80.33,1.37,200,Normal Activity,0
+L0340,2025-03-15T03:00:36,10.63.115.111,INFO,storage,dispatch,"Recorded dispatch on /v1/orders via west pool, HTTP 201",0,102,46.5,60.56,19.7,3.11,201,Normal Activity,0
+L0341,2025-03-15T04:04:49,10.244.107.185,WARN,worker,sync,"Processed sync on /v4/reports via central pool, HTTP 403",1,8,26.02,55.78,271.21,0.49,403,Normal Activity,0
+L0342,2025-03-15T05:30:08,10.133.110.33,WARN,billing,refresh,"Finished refresh on /v4/profiles via central pool, HTTP 404",0,47,41.56,57.31,318.69,9.23,404,Normal Activity,0
+L0343,2025-03-15T06:56:41,10.180.35.222,WARN,worker,query,"Processed query on /v3/tokens via west pool, HTTP 200",0,45,74.94,57.59,150.44,27.08,200,Normal Activity,0
+L0344,2025-03-15T07:21:54,10.203.118.40,INFO,storage,sync,"Recorded sync on /v2/items via local pool, HTTP 201",0,72,43.61,50.99,146.28,10.93,201,Normal Activity,0
+L0345,2025-03-15T08:01:17,10.242.133.136,INFO,storage,sync,"Closed sync on /v2/accounts via west pool, HTTP 201",1,22,49.77,46.24,75.87,10.32,201,Normal Activity,0
+L0346,2025-03-15T09:55:50,10.105.151.113,INFO,gateway,session,"Finished session on /v4/reports via east pool, HTTP 200",1,30,53.39,46.81,100.28,3.16,200,Normal Activity,0
+L0347,2025-03-15T10:18:59,10.176.130.120,ERROR,gateway,upload,"Processed upload on /v1/items via east pool, HTTP 404",0,371,46.94,57.63,296.58,30.71,404,Normal Activity,0
+L0348,2025-03-15T11:00:32,10.183.180.68,INFO,catalog,upload,"Processed upload on /v2/profiles via central pool, HTTP 204",0,26,35.07,76.4,163.4,2.26,204,Normal Activity,0
+L0349,2025-03-15T12:02:32,10.17.83.68,WARN,identity,sync,"Processed sync on /v4/accounts via central pool, HTTP 401",3,27,89.01,64.25,271.67,8.15,401,High CPU Usage,1
+L0350,2025-03-15T13:34:45,10.193.53.87,INFO,gateway,sync,"Recorded sync on /v3/jobs via local pool, HTTP 200",1,38,29.83,63.95,85.33,1.39,200,Normal Activity,0
+L0351,2025-03-15T14:18:14,10.129.43.119,ERROR,identity,dispatch,"Closed dispatch on /v2/items via central pool, HTTP 200",0,94,70.23,49.69,407.98,42.69,200,Normal Activity,0
+L0352,2025-03-15T15:07:22,10.91.61.22,WARN,gateway,dispatch,"Completed dispatch on /v4/orders via west pool, HTTP 401",0,65,27.47,53.4,37.11,47.59,401,Suspicious Data Transfer,1
+L0353,2025-03-15T16:50:23,10.195.128.159,WARN,storage,sync,"Completed sync on /v3/jobs via central pool, HTTP 200",0,47,35.97,31.11,163.69,3.24,200,Normal Activity,0
+L0354,2025-03-15T17:36:59,10.61.45.88,WARN,billing,dispatch,"Completed dispatch on /v3/accounts via central pool, HTTP 302",0,70,34.05,50.06,63.51,1.85,302,Normal Activity,0
+L0355,2025-03-15T18:28:44,10.140.4.215,INFO,worker,query,"Finished query on /v2/items via east pool, HTTP 400",0,42,68.21,83.14,490.04,3.7,400,Memory Overload,1
+L0356,2025-03-15T19:06:51,10.77.105.47,INFO,gateway,session,"Processed session on /v1/reports via central pool, HTTP 204",0,57,61.16,73.03,1105.17,22.15,204,Abnormal Response Time,1
+L0357,2025-03-15T20:51:05,10.166.148.57,INFO,storage,dispatch,"Recorded dispatch on /v4/items via central pool, HTTP 201",1,72,46.65,66.05,188.85,2.69,201,Normal Activity,0
+L0358,2025-03-15T21:47:32,10.44.79.189,INFO,gateway,session,"Processed session on /v4/items via local pool, HTTP 200",0,235,67.92,66.13,185.15,5.15,200,Normal Activity,0
+L0359,2025-03-15T22:39:38,10.2.94.63,ERROR,worker,sync,"Handled sync on /v4/profiles via local pool, HTTP 401",4,125,69.0,98.21,399.61,3.47,401,Memory Overload,1
+L0360,2025-03-15T23:19:14,10.6.241.204,INFO,gateway,dispatch,"Recorded dispatch on /v2/profiles via west pool, HTTP 204",0,86,35.85,57.81,99.36,6.71,204,Normal Activity,0
+L0361,2025-03-16T00:53:09,10.122.250.16,INFO,storage,refresh,"Completed refresh on /v3/profiles via west pool, HTTP 200",0,104,71.87,72.04,241.69,20.81,200,Normal Activity,0
+L0362,2025-03-16T01:07:20,10.115.215.100,ERROR,worker,sync,"Completed sync on /v2/accounts via central pool, HTTP 502",1,14,26.37,41.17,487.48,5.19,502,Server Errors,1
+L0363,2025-03-16T02:01:16,10.245.24.91,WARN,gateway,sync,"Processed sync on /v1/items via local pool, HTTP 403",7,36,45.82,46.43,87.56,2.6,403,Failed Authentication,1
+L0364,2025-03-16T03:05:54,10.68.151.151,WARN,identity,sync,"Completed sync on /v1/profiles via local pool, HTTP 200",1,34,0.0,35.92,99.53,3.37,200,Normal Activity,0
+L0365,2025-03-16T04:54:35,10.140.51.91,WARN,worker,refresh,"Finished refresh on /v1/tokens via west pool, HTTP 429",0,287,52.94,36.69,304.42,8.69,429,Excessive Requests,1
+L0366,2025-03-16T05:30:06,10.161.50.142,INFO,catalog,session,"Closed session on /v1/jobs via central pool, HTTP 401",1,45,69.27,62.67,154.09,3.82,401,Normal Activity,0
+L0367,2025-03-16T06:30:28,10.86.26.27,ERROR,catalog,dispatch,"Processed dispatch on /v1/jobs via west pool, HTTP 429",2,24,42.54,45.71,91.04,0.75,429,Normal Activity,0
+L0368,2025-03-16T07:43:37,10.190.192.126,INFO,storage,refresh,"Completed refresh on /v1/jobs via central pool, HTTP 201",1,35,18.9,25.46,204.79,1.76,201,Normal Activity,0
+L0369,2025-03-16T08:34:57,10.147.181.119,INFO,billing,upload,"Finished upload on /v2/reports via local pool, HTTP 429",6,268,55.69,48.36,253.92,3.45,429,Excessive Requests,1
+L0370,2025-03-16T09:24:27,10.144.134.173,INFO,billing,dispatch,"Handled dispatch on /v3/objects via central pool, HTTP 200",1,288,71.16,37.65,387.41,26.99,200,Excessive Requests,1
+L0371,2025-03-16T10:22:42,10.245.227.109,INFO,storage,session,"Closed session on /v3/jobs via local pool, HTTP 200",0,75,12.16,44.39,68.91,1.64,200,Normal Activity,0
+L0372,2025-03-16T11:42:13,10.134.183.177,WARN,identity,refresh,"Completed refresh on /v4/objects via west pool, HTTP 404",0,21,46.23,55.41,53.44,0.41,404,Normal Activity,0
+L0373,2025-03-16T12:50:21,10.167.23.72,INFO,identity,dispatch,"Completed dispatch on /v1/reports via west pool, HTTP 204",0,84,78.12,73.88,118.5,1.71,204,Normal Activity,0
+L0374,2025-03-16T13:42:08,10.180.5.231,WARN,storage,query,"Closed query on /v1/jobs via central pool, HTTP 500",1,35,100.0,52.86,292.13,7.8,500,High CPU Usage,1
+L0375,2025-03-16T14:52:55,10.30.226.161,WARN,storage,upload,"Recorded upload on /v2/jobs via local pool, HTTP 204",1,136,91.89,50.4,388.33,192.88,204,Suspicious Data Transfer,1
+L0376,2025-03-16T15:25:42,10.145.188.197,INFO,catalog,upload,"Processed upload on /v4/accounts via central pool, HTTP 200",0,61,85.21,42.62,312.08,1.51,200,High CPU Usage,1
+L0377,2025-03-16T16:53:28,10.1.146.15,INFO,billing,query,"Recorded query on /v1/tokens via east pool, HTTP 302",3,57,76.53,65.44,370.38,15.58,302,Normal Activity,0
+L0378,2025-03-16T17:55:55,10.207.30.14,WARN,gateway,session,"Completed session on /v4/jobs via west pool, HTTP 403",2,32,42.41,41.99,800.23,13.72,403,Normal Activity,0
+L0379,2025-03-16T18:15:12,10.128.160.46,INFO,identity,query,"Finished query on /v1/items via central pool, HTTP 401",11,36,68.95,56.33,574.29,1.95,401,Failed Authentication,1
+L0380,2025-03-16T19:06:09,10.81.219.227,INFO,worker,sync,"Handled sync on /v2/profiles via east pool, HTTP 500",4,81,55.38,74.11,161.56,8.85,500,Normal Activity,0
+L0381,2025-03-16T20:08:25,10.58.115.253,WARN,catalog,query,"Closed query on /v4/objects via west pool, HTTP 401",3,47,48.15,63.64,175.27,1.79,401,Unauthorized Access,1
+L0382,2025-03-16T21:23:59,10.233.173.9,INFO,catalog,refresh,"Recorded refresh on /v4/tokens via west pool, HTTP 200",1,258,39.55,59.77,57.23,3.16,200,Excessive Requests,1
+L0383,2025-03-16T22:15:48,10.245.144.149,WARN,storage,session,"Finished session on /v4/objects via east pool, HTTP 503",0,66,5.89,41.76,390.2,2.33,503,Server Errors,1
+L0384,2025-03-16T23:42:12,10.81.205.117,WARN,catalog,query,"Processed query on /v4/reports via local pool, HTTP 200",0,24,31.94,47.92,65.78,0.33,200,Normal Activity,0
+L0385,2025-03-17T00:50:38,10.195.102.25,INFO,worker,refresh,"Finished refresh on /v1/orders via central pool, HTTP 200",0,97,50.18,62.03,158.84,11.75,200,Normal Activity,0
+L0386,2025-03-17T01:47:32,10.42.253.149,ERROR,worker,upload,"Completed upload on /v1/objects via east pool, HTTP 400",1,207,72.72,94.13,141.05,7.7,400,Normal Activity,0
+L0387,2025-03-17T02:21:06,10.1.92.30,INFO,billing,query,"Recorded query on /v1/tokens via west pool, HTTP 200",0,25,59.28,48.95,72.24,2.67,200,Normal Activity,0
+L0388,2025-03-17T03:52:54,10.69.177.141,INFO,worker,refresh,"Recorded refresh on /v2/orders via central pool, HTTP 200",0,20,29.88,37.22,183.08,0.49,200,Normal Activity,0
+L0389,2025-03-17T04:03:57,10.10.229.45,INFO,billing,upload,"Finished upload on /v1/accounts via central pool, HTTP 200",0,32,49.88,60.64,406.07,2.55,200,Normal Activity,0
+L0390,2025-03-17T05:21:17,10.168.180.27,INFO,storage,session,"Recorded session on /v3/tokens via east pool, HTTP 200",1,35,36.51,38.65,224.69,1.7,200,Normal Activity,0
+L0391,2025-03-17T06:44:01,10.145.26.74,INFO,gateway,dispatch,"Finished dispatch on /v4/orders via local pool, HTTP 302",0,88,82.15,70.29,807.88,16.28,302,Normal Activity,0
+L0392,2025-03-17T07:27:46,10.114.100.231,INFO,catalog,dispatch,"Recorded dispatch on /v2/accounts via east pool, HTTP 200",0,93,13.2,57.31,227.64,6.18,200,Normal Activity,0
+L0393,2025-03-17T08:53:49,10.61.216.181,WARN,catalog,refresh,"Completed refresh on /v4/orders via east pool, HTTP 201",0,59,84.44,82.89,497.99,2.87,201,Memory Overload,1
+L0394,2025-03-17T09:13:54,10.7.18.207,WARN,worker,sync,"Finished sync on /v2/accounts via local pool, HTTP 200",1,18,43.21,59.21,70.69,2.94,200,Normal Activity,0
+L0395,2025-03-17T10:47:13,10.123.100.246,WARN,catalog,query,"Processed query on /v1/items via central pool, HTTP 401",0,49,40.16,49.22,116.75,64.46,401,Normal Activity,0
+L0396,2025-03-17T11:55:48,10.170.230.33,WARN,identity,refresh,"Completed refresh on /v1/objects via east pool, HTTP 204",1,113,76.27,73.96,181.97,15.12,204,Normal Activity,0
+L0397,2025-03-17T12:32:48,10.228.98.210,INFO,storage,upload,"Closed upload on /v2/accounts via east pool, HTTP 200",0,51,59.09,66.98,185.87,1.03,200,Normal Activity,0
+L0398,2025-03-17T13:42:30,10.11.215.222,INFO,billing,upload,"Completed upload on /v2/reports via west pool, HTTP 200",0,40,49.22,49.41,181.31,5.23,200,Normal Activity,0
+L0399,2025-03-17T14:32:10,10.198.32.122,INFO,storage,session,"Processed session on /v3/tokens via west pool, HTTP 200",0,49,53.8,50.87,397.34,17.01,200,Normal Activity,0
+L0400,2025-03-17T15:02:04,10.56.138.206,INFO,billing,query,"Processed query on /v3/orders via central pool, HTTP 200",0,33,92.0,32.64,504.68,0.46,200,High CPU Usage,1
+L0401,2025-03-17T16:00:49,10.39.27.135,INFO,gateway,upload,"Closed upload on /v1/objects via east pool, HTTP 204",0,39,14.12,57.75,78.18,7.88,204,Normal Activity,0
+L0402,2025-03-17T17:11:52,10.25.57.108,INFO,billing,sync,"Completed sync on /v2/items via west pool, HTTP 204",2,12,29.68,64.9,67.75,7.67,204,Normal Activity,0
+L0403,2025-03-17T18:54:58,10.167.139.123,ERROR,identity,refresh,"Closed refresh on /v2/tokens via east pool, HTTP 403",4,95,61.9,49.7,224.04,6.64,403,Unauthorized Access,1
+L0404,2025-03-17T19:10:23,10.133.10.122,INFO,storage,dispatch,"Finished dispatch on /v2/objects via west pool, HTTP 200",0,24,52.56,48.02,36.73,5.05,200,Normal Activity,0
+L0405,2025-03-17T20:26:23,10.195.22.28,INFO,identity,query,"Completed query on /v2/objects via local pool, HTTP 200",0,35,41.31,54.2,154.89,1.92,200,Normal Activity,0
+L0406,2025-03-17T21:00:59,10.7.149.33,ERROR,billing,upload,"Closed upload on /v3/tokens via central pool, HTTP 503",0,90,33.88,50.63,490.55,2.83,503,Server Errors,1
+L0407,2025-03-17T22:36:11,10.31.58.146,INFO,gateway,sync,"Completed sync on /v1/profiles via west pool, HTTP 200",0,43,33.81,76.44,192.59,82.49,200,Normal Activity,0
+L0408,2025-03-17T23:46:49,10.166.98.54,ERROR,gateway,session,"Processed session on /v4/orders via west pool, HTTP 429",0,43,49.74,27.42,343.03,2.55,429,Normal Activity,0
+L0409,2025-03-18T00:38:54,10.158.218.66,INFO,worker,upload,"Handled upload on /v2/orders via central pool, HTTP 200",1,41,19.21,38.57,841.79,9.23,200,Abnormal Response Time,1
+L0410,2025-03-18T01:53:36,10.3.2.236,WARN,gateway,upload,"Recorded upload on /v2/items via east pool, HTTP 403",0,17,5.06,30.34,98.31,2.81,403,Normal Activity,0
+L0411,2025-03-18T02:58:52,10.236.210.6,INFO,identity,sync,"Handled sync on /v4/orders via central pool, HTTP 200",0,27,100.0,35.34,319.66,7.29,200,High CPU Usage,1
+L0412,2025-03-18T03:48:40,10.70.103.223,INFO,gateway,dispatch,"Handled dispatch on /v2/jobs via west pool, HTTP 200",6,19,25.5,20.09,44.01,3.7,200,Normal Activity,0
+L0413,2025-03-18T04:48:32,10.126.130.145,WARN,storage,upload,"Completed upload on /v4/items via west pool, HTTP 200",0,79,58.2,59.78,59.34,0.27,200,Normal Activity,0
+L0414,2025-03-18T05:42:07,10.120.16.88,INFO,storage,dispatch,"Closed dispatch on /v2/jobs via east pool, HTTP 200",0,104,63.46,56.8,30.93,1.31,200,Normal Activity,0
+L0415,2025-03-18T06:23:06,10.37.155.115,ERROR,billing,upload,"Recorded upload on /v2/jobs via local pool, HTTP 503",1,39,56.46,69.63,575.45,15.54,503,Server Errors,1
+L0416,2025-03-18T07:47:59,10.255.168.171,WARN,catalog,query,"Completed query on /v2/accounts via local pool, HTTP 200",0,58,55.46,20.46,153.39,8.64,200,Normal Activity,0
+L0417,2025-03-18T08:33:47,10.81.171.211,INFO,billing,sync,"Processed sync on /v2/orders via central pool, HTTP 200",0,46,31.81,27.77,262.09,0.33,200,Normal Activity,0
+L0418,2025-03-18T09:12:45,10.108.50.145,WARN,identity,dispatch,"Closed dispatch on /v2/tokens via west pool, HTTP 401",6,34,32.18,58.74,91.69,5.96,401,Failed Authentication,1
+L0419,2025-03-18T10:51:48,10.141.189.1,INFO,storage,query,"Handled query on /v2/tokens via central pool, HTTP 204",0,68,97.5,62.92,68.25,3.87,204,Normal Activity,0
+L0420,2025-03-18T11:26:25,10.49.231.150,INFO,storage,dispatch,"Finished dispatch on /v2/tokens via local pool, HTTP 200",0,75,48.18,66.59,274.62,5.42,200,Normal Activity,0
+L0421,2025-03-18T12:50:55,10.112.13.63,INFO,gateway,sync,"Processed sync on /v3/reports via local pool, HTTP 200",1,41,72.09,92.87,256.76,6.33,200,Memory Overload,1
+L0422,2025-03-18T13:05:33,10.234.216.174,INFO,identity,sync,"Completed sync on /v3/reports via west pool, HTTP 200",1,50,66.73,50.32,92.55,55.74,200,Normal Activity,0
+L0423,2025-03-18T14:32:26,10.178.123.28,INFO,worker,query,"Recorded query on /v2/tokens via local pool, HTTP 401",0,44,26.58,35.55,155.77,1.86,401,Normal Activity,0
+L0424,2025-03-18T15:13:22,10.181.165.158,INFO,billing,refresh,"Finished refresh on /v2/reports via central pool, HTTP 201",1,51,74.13,72.13,160.72,4.71,201,Normal Activity,0
+L0425,2025-03-18T16:34:40,10.65.66.65,INFO,billing,dispatch,"Finished dispatch on /v2/accounts via west pool, HTTP 429",0,61,82.3,71.95,151.42,7.75,429,Normal Activity,0
+L0426,2025-03-18T17:43:07,10.47.148.232,INFO,gateway,dispatch,"Processed dispatch on /v4/accounts via central pool, HTTP 200",0,5,9.67,30.06,88.47,0.67,200,Normal Activity,0
+L0427,2025-03-18T18:29:00,10.215.150.175,INFO,catalog,sync,"Processed sync on /v1/items via local pool, HTTP 200",0,27,56.36,83.94,164.73,14.94,200,Normal Activity,0
+L0428,2025-03-18T19:41:39,10.92.56.68,INFO,gateway,session,"Recorded session on /v2/orders via local pool, HTTP 200",3,56,37.93,26.6,80.31,0.68,200,Normal Activity,0
+L0429,2025-03-18T20:42:22,10.100.169.128,INFO,billing,sync,"Closed sync on /v4/accounts via local pool, HTTP 200",0,41,46.6,26.33,148.08,5.82,200,Normal Activity,0
+L0430,2025-03-18T21:57:17,10.79.109.146,ERROR,catalog,upload,"Recorded upload on /v4/items via local pool, HTTP 401",0,66,48.21,44.26,38.57,0.61,401,Normal Activity,0
+L0431,2025-03-18T22:39:05,10.13.78.36,INFO,catalog,session,"Closed session on /v3/profiles via west pool, HTTP 204",0,23,26.07,75.07,71.86,12.61,204,Normal Activity,0
+L0432,2025-03-18T23:12:52,10.154.214.207,INFO,catalog,refresh,"Processed refresh on /v1/reports via east pool, HTTP 200",1,25,31.13,50.34,206.33,0.56,200,Normal Activity,0
+L0433,2025-03-19T00:40:40,10.53.38.125,ERROR,catalog,session,"Finished session on /v3/items via west pool, HTTP 400",1,72,67.46,46.12,277.39,6.69,400,Normal Activity,0
+L0434,2025-03-19T01:31:29,10.169.242.215,ERROR,storage,dispatch,"Closed dispatch on /v4/profiles via local pool, HTTP 403",0,37,37.15,37.86,629.19,2.95,403,Normal Activity,0
+L0435,2025-03-19T02:39:58,10.5.179.105,ERROR,worker,query,"Finished query on /v4/items via local pool, HTTP 429",0,79,19.21,55.68,219.56,2.41,429,Normal Activity,0
+L0436,2025-03-19T03:32:43,10.109.11.125,INFO,worker,sync,"Handled sync on /v4/jobs via local pool, HTTP 200",0,138,72.2,55.49,190.29,12.65,200,Normal Activity,0
+L0437,2025-03-19T04:56:25,10.239.2.150,INFO,gateway,upload,"Completed upload on /v4/tokens via central pool, HTTP 204",2,91,60.27,42.0,308.54,12.07,204,Normal Activity,0
+L0438,2025-03-19T05:02:02,10.136.249.58,INFO,storage,query,"Completed query on /v1/items via west pool, HTTP 200",1,18,38.26,49.8,76.26,9.18,200,Normal Activity,0
+L0439,2025-03-19T06:22:13,10.44.147.118,INFO,billing,refresh,"Closed refresh on /v1/reports via local pool, HTTP 200",0,98,37.6,71.65,54.96,95.87,200,Suspicious Data Transfer,1
+L0440,2025-03-19T07:14:03,10.185.57.178,INFO,gateway,dispatch,"Processed dispatch on /v1/objects via central pool, HTTP 200",0,45,25.0,72.97,67.26,6.06,200,Normal Activity,0
+L0441,2025-03-19T08:29:57,10.50.240.240,INFO,gateway,upload,"Recorded upload on /v4/reports via central pool, HTTP 200",4,14,23.65,47.01,88.01,4.33,200,Normal Activity,0
+L0442,2025-03-19T09:02:26,10.72.76.66,INFO,billing,sync,"Closed sync on /v1/orders via west pool, HTTP 200",1,39,70.32,51.92,135.47,8.49,200,Normal Activity,0
+L0443,2025-03-19T10:20:37,10.161.54.193,WARN,identity,refresh,"Processed refresh on /v4/reports via west pool, HTTP 200",0,318,100.0,64.91,278.98,4.38,200,Excessive Requests,1
+L0444,2025-03-19T11:14:28,10.247.228.175,INFO,identity,refresh,"Processed refresh on /v1/accounts via east pool, HTTP 200",2,28,42.73,36.04,335.51,3.03,200,Normal Activity,0
+L0445,2025-03-19T12:37:31,10.251.217.12,INFO,billing,refresh,"Finished refresh on /v3/tokens via east pool, HTTP 404",0,41,35.96,47.16,107.66,2.61,404,Normal Activity,0
+L0446,2025-03-19T13:06:50,10.60.20.16,ERROR,billing,dispatch,"Closed dispatch on /v1/tokens via central pool, HTTP 403",5,60,53.02,75.72,398.37,2.93,403,Unauthorized Access,1
+L0447,2025-03-19T14:43:43,10.53.156.235,WARN,worker,sync,"Recorded sync on /v3/profiles via east pool, HTTP 204",1,41,18.99,30.25,142.76,6.38,204,Normal Activity,0
+L0448,2025-03-19T15:18:18,10.13.132.101,INFO,storage,dispatch,"Handled dispatch on /v1/objects via west pool, HTTP 404",2,136,38.46,59.0,275.36,0.47,404,Normal Activity,0
+L0449,2025-03-19T16:07:47,10.49.169.186,WARN,gateway,refresh,"Completed refresh on /v4/accounts via local pool, HTTP 400",0,77,60.39,69.26,91.1,1.1,400,Normal Activity,0
+L0450,2025-03-19T17:49:12,10.42.37.102,INFO,billing,session,"Recorded session on /v3/accounts via east pool, HTTP 200",2,30,62.03,31.78,91.5,11.05,200,Normal Activity,0
+L0451,2025-03-19T18:23:20,10.118.194.192,INFO,worker,session,"Finished session on /v3/reports via east pool, HTTP 200",0,840,67.43,66.12,88.26,3.27,200,Normal Activity,0
+L0452,2025-03-19T19:49:59,10.9.7.139,WARN,gateway,dispatch,"Processed dispatch on /v4/tokens via west pool, HTTP 200",0,109,28.02,96.25,388.97,12.1,200,Memory Overload,1
+L0453,2025-03-19T20:55:53,10.211.94.28,INFO,gateway,query,"Processed query on /v2/orders via central pool, HTTP 201",0,78,9.89,66.16,290.01,7.6,201,Normal Activity,0
+L0454,2025-03-19T21:05:43,10.206.189.51,INFO,billing,dispatch,"Completed dispatch on /v3/objects via local pool, HTTP 200",0,109,76.55,73.76,477.76,1.8,200,Normal Activity,0
+L0455,2025-03-19T22:31:24,10.108.106.140,INFO,storage,refresh,"Finished refresh on /v2/orders via east pool, HTTP 201",0,27,19.9,99.46,412.82,1.43,201,Memory Overload,1
+L0456,2025-03-19T23:16:22,10.249.79.149,INFO,identity,refresh,"Processed refresh on /v1/orders via west pool, HTTP 201",0,37,47.17,35.06,82.93,2.99,201,Normal Activity,0
+L0457,2025-03-20T00:33:55,10.150.133.212,INFO,billing,sync,"Recorded sync on /v3/accounts via east pool, HTTP 302",0,64,59.88,84.18,271.67,2.86,302,Normal Activity,0
+L0458,2025-03-20T01:41:13,10.85.14.24,INFO,worker,refresh,"Completed refresh on /v1/reports via local pool, HTTP 200",0,56,39.1,66.3,117.7,27.32,200,Normal Activity,0
+L0459,2025-03-20T02:13:51,10.200.71.107,WARN,identity,sync,"Recorded sync on /v3/tokens via local pool, HTTP 200",1,19,14.75,69.84,187.35,1.55,200,Normal Activity,0
+L0460,2025-03-20T03:23:56,10.23.247.39,INFO,catalog,query,"Closed query on /v3/reports via local pool, HTTP 200",0,62,48.73,40.36,79.44,6.9,200,Normal Activity,0
+L0461,2025-03-20T04:16:05,10.106.202.7,INFO,worker,query,"Finished query on /v4/profiles via local pool, HTTP 200",5,48,62.15,50.83,156.86,96.81,200,Suspicious Data Transfer,1
+L0462,2025-03-20T05:09:17,10.181.87.53,WARN,identity,dispatch,"Handled dispatch on /v1/orders via local pool, HTTP 302",1,176,91.38,72.73,178.77,8.63,302,Normal Activity,0
+L0463,2025-03-20T06:32:23,10.71.73.145,INFO,worker,upload,"Recorded upload on /v2/objects via central pool, HTTP 200",0,46,73.21,52.9,195.41,9.53,200,Normal Activity,0
+L0464,2025-03-20T07:36:03,10.93.188.246,WARN,identity,session,"Handled session on /v1/objects via central pool, HTTP 404",0,22,58.76,52.05,176.27,1.2,404,Normal Activity,0
+L0465,2025-03-20T08:29:27,10.28.36.66,INFO,billing,dispatch,"Handled dispatch on /v3/profiles via local pool, HTTP 404",0,13,52.22,45.94,207.44,3.01,404,Normal Activity,0
+L0466,2025-03-20T09:04:14,10.173.223.188,INFO,identity,query,"Closed query on /v2/tokens via east pool, HTTP 201",1,16,81.99,87.94,381.55,1.01,201,Memory Overload,1
+L0467,2025-03-20T10:28:18,10.102.112.242,INFO,identity,dispatch,"Completed dispatch on /v3/reports via local pool, HTTP 204",0,4,45.51,65.07,73.76,0.63,204,Normal Activity,0
+L0468,2025-03-20T11:12:18,10.163.5.134,INFO,storage,query,"Finished query on /v4/accounts via west pool, HTTP 401",0,40,59.96,48.87,242.97,0.47,401,Normal Activity,0
+L0469,2025-03-20T12:34:58,10.107.247.57,INFO,gateway,sync,"Completed sync on /v3/objects via central pool, HTTP 200",0,103,81.47,62.49,145.86,5.92,200,Normal Activity,0
+L0470,2025-03-20T13:02:04,10.153.33.50,INFO,catalog,upload,"Closed upload on /v1/items via local pool, HTTP 201",0,69,47.49,66.59,168.0,0.69,201,Normal Activity,0
+L0471,2025-03-20T14:38:34,10.131.253.56,INFO,gateway,refresh,"Processed refresh on /v2/items via east pool, HTTP 403",2,84,58.87,57.95,242.3,22.68,403,Unauthorized Access,1
+L0472,2025-03-20T15:03:26,10.168.125.10,INFO,identity,sync,"Processed sync on /v1/profiles via east pool, HTTP 404",0,54,29.38,32.31,265.21,13.01,404,Normal Activity,0
+L0473,2025-03-20T16:33:49,10.116.46.94,WARN,gateway,session,"Handled session on /v4/orders via central pool, HTTP 204",0,45,53.83,69.45,117.33,1.45,204,Normal Activity,0
+L0474,2025-03-20T17:07:38,10.145.83.49,INFO,gateway,session,"Handled session on /v3/tokens via local pool, HTTP 200",2,70,40.98,63.66,508.35,6.36,200,Normal Activity,0
+L0475,2025-03-20T18:00:41,10.144.9.154,INFO,billing,sync,"Handled sync on /v1/objects via central pool, HTTP 200",0,26,10.08,56.06,558.78,5.84,200,Normal Activity,0
+L0476,2025-03-20T19:02:07,10.75.192.172,INFO,billing,dispatch,"Processed dispatch on /v3/objects via local pool, HTTP 200",0,13,27.87,39.33,33.38,2.18,200,Normal Activity,0
+L0477,2025-03-20T20:30:24,10.200.163.103,INFO,catalog,refresh,"Closed refresh on /v4/orders via east pool, HTTP 200",0,37,32.76,58.13,124.0,26.26,200,Normal Activity,0
+L0478,2025-03-20T21:00:30,10.51.69.125,INFO,identity,dispatch,"Processed dispatch on /v1/profiles via local pool, HTTP 204",1,44,69.12,67.34,152.69,8.26,204,Normal Activity,0
+L0479,2025-03-20T22:09:57,10.142.173.126,INFO,storage,session,"Completed session on /v4/items via west pool, HTTP 302",0,71,61.36,38.07,105.16,9.82,302,Normal Activity,0
+L0480,2025-03-20T23:45:08,10.84.220.208,INFO,catalog,query,"Recorded query on /v2/items via central pool, HTTP 502",0,20,15.32,53.64,309.28,0.91,502,Server Errors,1
+L0481,2025-03-21T00:48:10,10.194.163.192,ERROR,catalog,upload,"Handled upload on /v2/objects via east pool, HTTP 401",2,86,38.52,57.38,380.66,1.42,401,Normal Activity,0
+L0482,2025-03-21T01:44:16,10.207.56.151,WARN,gateway,query,"Closed query on /v3/items via central pool, HTTP 403",7,46,60.25,73.78,132.54,10.18,403,Failed Authentication,1
+L0483,2025-03-21T02:46:03,10.17.129.121,INFO,catalog,upload,"Completed upload on /v1/objects via central pool, HTTP 200",2,31,17.51,38.48,121.76,1.18,200,Normal Activity,0
+L0484,2025-03-21T03:23:53,10.239.205.162,INFO,gateway,sync,"Finished sync on /v2/profiles via central pool, HTTP 401",0,55,55.87,65.82,26.31,3.5,401,Normal Activity,0
+L0485,2025-03-21T04:07:11,10.248.67.180,INFO,identity,refresh,"Closed refresh on /v2/objects via local pool, HTTP 200",0,31,54.21,62.69,318.96,2.64,200,Normal Activity,0
+L0486,2025-03-21T05:32:07,10.213.72.4,WARN,catalog,sync,"Closed sync on /v3/orders via local pool, HTTP 200",0,27,16.22,43.17,290.44,3.7,200,Normal Activity,0
+L0487,2025-03-21T06:08:28,10.98.114.112,INFO,billing,dispatch,"Completed dispatch on /v3/items via local pool, HTTP 200",1,97,74.49,53.38,251.86,1.61,200,Normal Activity,0
+L0488,2025-03-21T07:09:28,10.38.42.239,INFO,identity,dispatch,"Finished dispatch on /v2/accounts via central pool, HTTP 201",1,52,23.33,40.24,98.65,0.46,201,Normal Activity,0
+L0489,2025-03-21T08:30:19,10.219.145.83,WARN,catalog,dispatch,"Processed dispatch on /v3/jobs via local pool, HTTP 200",0,55,45.32,84.57,226.01,21.89,200,Normal Activity,0
+L0490,2025-03-21T09:38:19,10.249.202.164,WARN,billing,session,"Completed session on /v1/orders via west pool, HTTP 200",1,233,16.91,51.68,41.06,3.1,200,Excessive Requests,1
+L0491,2025-03-21T10:43:37,10.166.23.100,INFO,worker,query,"Completed query on /v1/profiles via local pool, HTTP 200",1,144,81.33,91.86,883.43,28.23,200,Memory Overload,1
+L0492,2025-03-21T11:37:23,10.227.80.118,INFO,catalog,refresh,"Completed refresh on /v1/objects via west pool, HTTP 200",1,38,78.49,64.8,836.01,34.1,200,Abnormal Response Time,1
+L0493,2025-03-21T12:05:32,10.100.121.23,INFO,identity,session,"Finished session on /v3/objects via local pool, HTTP 200",0,74,16.73,66.22,49.08,3.87,200,Normal Activity,0
+L0494,2025-03-21T13:23:11,10.172.36.89,INFO,storage,query,"Finished query on /v3/orders via central pool, HTTP 302",3,59,57.4,65.84,110.9,0.22,302,Normal Activity,0
+L0495,2025-03-21T14:38:54,10.6.3.24,INFO,identity,upload,"Handled upload on /v4/reports via east pool, HTTP 200",0,41,29.74,87.35,169.09,22.68,200,Normal Activity,0
+L0496,2025-03-21T15:32:52,10.133.43.123,INFO,identity,query,"Completed query on /v4/objects via west pool, HTTP 200",0,20,15.38,37.21,91.66,0.77,200,Normal Activity,0
+L0497,2025-03-21T16:15:16,10.155.62.244,WARN,catalog,upload,"Recorded upload on /v3/tokens via local pool, HTTP 401",3,82,71.13,73.15,462.94,4.77,401,Normal Activity,0
+L0498,2025-03-21T17:47:16,10.126.207.159,INFO,worker,session,"Handled session on /v1/objects via central pool, HTTP 204",0,62,45.93,42.55,146.97,83.68,204,Suspicious Data Transfer,1
+L0499,2025-03-21T18:45:01,10.12.234.190,INFO,catalog,refresh,"Processed refresh on /v2/reports via central pool, HTTP 401",1,26,53.98,32.79,67.38,2.51,401,Unauthorized Access,1
+L0500,2025-03-21T19:27:41,10.96.173.106,INFO,worker,session,"Closed session on /v1/orders via west pool, HTTP 200",0,15,11.82,53.31,180.53,4.75,200,Normal Activity,0
