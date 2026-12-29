@@ -7,7 +7,7 @@ from time import perf_counter
 import joblib
 import pandas as pd
 from sklearn.ensemble import (
-    AdaBoostClassifier,
+    GradientBoostingClassifier,
     BaggingClassifier,
     RandomForestClassifier,
     StackingClassifier,
@@ -44,7 +44,7 @@ def classical(i, j):
         max_depth=[4, 7][j], min_samples_leaf=4, random_state=42
     )
     forest = RandomForestClassifier(
-        n_estimators=80, max_depth=[6, None][j], min_samples_leaf=2, random_state=42
+        n_estimators=100, max_depth=[6, None][j], min_samples_leaf=2, random_state=42
     )
     if i == 6:
         bases = [
@@ -62,11 +62,11 @@ def classical(i, j):
         knn,
         tree,
         forest,
-        BaggingClassifier(estimator=tree, n_estimators=40, random_state=42),
-        AdaBoostClassifier(
-            estimator=DecisionTreeClassifier(max_depth=j + 1),
-            n_estimators=45,
-            learning_rate=0.55,
+        BaggingClassifier(estimator=tree, n_estimators=50, random_state=42),
+        GradientBoostingClassifier(
+            max_depth=j + 1,
+            n_estimators=80,
+            learning_rate=0.1,
             random_state=42,
         ),
         None,
@@ -83,7 +83,12 @@ def neural(i, a, b, folder):
     k.backend.clear_session()
     k.utils.set_random_seed(42)
     tf.config.experimental.enable_op_determinism()
-    prep = preprocess()
+    if i == 9:
+        from sklearn.preprocessing import MinMaxScaler
+
+        prep = make_pipeline(preprocess(30), MinMaxScaler(clip=True))
+    else:
+        prep = preprocess()
     x = prep.fit_transform(a[FIELDS], a.Label).astype("float32")
     v = prep.transform(b[FIELDS]).astype("float32")
     y, z = a.Label.to_numpy("float32"), b.Label.to_numpy("float32")
@@ -104,33 +109,41 @@ def neural(i, a, b, folder):
         h = k.layers.Dropout(0.2)(h)
         h = dense(16, activation="relu")(h)
     else:
-        h = start
-        for width in (32, 16, 8):
-            h = dense(width, activation="relu")(h)
-        encoder = k.Model(start, h)
-        for width in (16, 32):
-            h = dense(width, activation="relu")(h)
-        ae = k.Model(start, dense(x.shape[1])(h))
-        ae.compile(optimizer="adam", loss="mse")
-        normal = x[y == 0]
-        hist["reconstruction"] = ae.fit(
-            batches(normal, normal, True), epochs=30, verbose=0
-        ).history["loss"]
-        ae.save(folder / "autoencoder.keras")
-        encoder.save(folder / "encoder.keras")
-        frozen = k.models.load_model(folder / "encoder.keras", compile=False)
-        frozen.trainable = False
-        h = dense(12, activation="relu")(frozen(start))
+        # Place 30 measurements and six padding cells into a tiny grayscale image.
+        cells = k.layers.Reshape((30, 1))(start)
+        padded = k.layers.ZeroPadding1D((0, 6))(cells)
+        gray = k.layers.Reshape((6, 6, 1))(padded)
+        rgb = k.layers.Concatenate()([gray, gray, gray])
+        pixels = k.layers.Resizing(96, 96, interpolation="nearest")(rgb)
+        pixels = k.layers.Rescaling(2, offset=-1)(pixels)
+        # Use the official ImageNet backbone without its photo classifier.
+        weights = (
+            MODELS / "mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_96_no_top.h5"
+        )
+        base = k.applications.MobileNetV2(
+            input_shape=(96, 96, 3), include_top=False, weights=str(weights)
+        )
+        for index, layer in enumerate(base.layers):
+            # Preserve batch statistics because our training batches are small.
+            layer.trainable = index >= len(base.layers) - 100 and not isinstance(
+                layer, k.layers.BatchNormalization
+            )
+        h = k.layers.GlobalAveragePooling2D()(base(pixels, training=False))
     net = k.Model(start, dense(1, activation="sigmoid")(h))
-    net.compile(optimizer="adam", loss="binary_crossentropy", metrics=["accuracy"])
+    net.compile(
+        run_eagerly=i == 9,  # Avoid building a large gradient graph on CPU laptops.
+        optimizer=k.optimizers.Adam(learning_rate=0.001 if i == 8 else 0.0001),
+        loss="binary_crossentropy",
+        metrics=["accuracy"],
+    )
     stop = k.callbacks.EarlyStopping(
-        patience=6, monitor="val_loss", restore_best_weights=True
+        patience=6 if i == 8 else 2, monitor="val_loss", restore_best_weights=True
     )
     hist.update(
         net.fit(
             batches(x, y, True),
             validation_data=batches(v, z),
-            epochs=50,
+            epochs=50 if i == 8 else 4,
             callbacks=[stop],
             verbose=0,
         ).history
@@ -189,7 +202,7 @@ def evaluate(model, t, d, elapsed):
 
 
 def cross_validate(dev, folds, indices):
-    # Every model sees the same train and validation indexes. Rebuild even the encoder in each fold.
+    # Rebuild each model, including MobileNetV2, on the same outer partitions.
     rows = []
     with TemporaryDirectory() as tmp, threadpool_limits(limits=1):
         for i in indices:
@@ -197,9 +210,20 @@ def cross_validate(dev, folds, indices):
             for n, (train, val) in enumerate(folds, 1):
                 start = perf_counter()
                 m, t, j, _ = fit(i, dev.iloc[train], Path(tmp))
-                metrics, detail, _ = evaluate(
+                metrics, detail, raw = evaluate(
                     m, t, dev.iloc[val], perf_counter() - start
                 )
+                # Compare decisions on the same outer scores before threshold tuning.
+                before = [score >= 0.5 for score in raw]
+                actual = dev.iloc[val].Label
+                metrics.update(
+                    DefaultF1=f1_score(actual, before),
+                    DefaultPrecision=precision_score(actual, before, zero_division=0),
+                    DefaultRecall=recall_score(actual, before),
+                    DefaultAccuracy=accuracy_score(actual, before),
+                )
+                print(NAMES[i], n, metrics["F1"], flush=True)
+                del m
                 rows.append(
                     dict(
                         Model=NAMES[i],

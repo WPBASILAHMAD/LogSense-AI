@@ -68,8 +68,8 @@ def render(meta, pred, table):
     save("importance")
     for i in [8, 9]:
         h = meta["models"][NAMES[i]]["history"]
-        _fig, axes = plt.subplots(1, 2 + (i == 9), figsize=(12, 4))
-        for ax, k in zip(axes, ["loss", "accuracy", "reconstruction"]):
+        _fig, axes = plt.subplots(1, 2, figsize=(12, 4))
+        for ax, k in zip(axes, ["loss", "accuracy"]):
             for col in [k, "val_" + k]:
                 if col in h:
                     ax.plot(range(1, len(h[col]) + 1), h[col], label=col)

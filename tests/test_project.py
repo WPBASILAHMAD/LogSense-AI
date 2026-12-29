@@ -83,14 +83,62 @@ def test_artifact(i):
 def test_pretraining():
     from tensorflow import keras
 
-    ae, enc, head = [
-        keras.models.load_model(MODELS / f"{k}.keras", compile=False)
-        for k in ["autoencoder", "encoder", "9"]
+    import hashlib
+
+    weights = (
+        MODELS / "mobilenet_v2_weights_tf_dim_ordering_tf_kernels_1.0_96_no_top.h5"
+    )
+    assert (
+        hashlib.sha256(weights.read_bytes()).hexdigest()
+        == "8b474d1d1d281884fdbae8a4ff671a6c8edbbb62605cfbf6c7e827424bf91739"
+    )
+    prep, model = load(9)
+    assert prep.transform(dev.head()).shape == (5, 30)
+    base = next(layer for layer in model.layers if isinstance(layer, keras.Model))
+    assert base.input_shape == (None, 96, 96, 3)
+    # Keras can reset the flag on a weightless InputLayer when reloading.
+    # Verify the actual parameters as well as the absence of trainable weights.
+    original = keras.applications.MobileNetV2(
+        include_top=False, input_shape=(96, 96, 3), weights=str(weights)
+    )
+    for trained, initial in zip(base.layers[:-100], original.layers[:-100], strict=True):
+        assert not trained.trainable_weights
+        for saved, source in zip(trained.get_weights(), initial.get_weights(), strict=True):
+            np.testing.assert_array_equal(saved, source)
+    assert any(
+        not np.array_equal(trained.kernel.numpy(), initial.kernel.numpy())
+        for trained, initial in zip(base.layers[-100:], original.layers[-100:], strict=True)
+        if isinstance(trained, keras.layers.Conv2D)
+    )
+    assert all(
+        not layer.trainable
+        for layer in base.layers
+        if isinstance(layer, keras.layers.BatchNormalization)
+    )
+    assert any(layer.trainable_weights for layer in base.layers[-100:])
+    assert model.output_shape == (None, 1)
+
+
+def test_classroom_model_set():
+    from sklearn.ensemble import GradientBoostingClassifier
+
+    assert NAMES == [
+        "Logistic Regression",
+        "KNN",
+        "Decision Tree",
+        "Random Forest",
+        "Bagging",
+        "Gradient Boosting",
+        "Stacking",
+        "Voting",
+        "ANN",
+        "MobileNetV2",
     ]
-    assert enc.output_shape[-1] == 8 and ae.output_shape[-1] == 24
-    assert not head.layers[1].trainable
-    for a, b in zip(enc.get_weights(), head.layers[1].get_weights()):
-        np.testing.assert_array_equal(a, b)
+    assert isinstance(load(5)[-1], GradientBoostingClassifier)
+    assert load(3)[-1].n_estimators == 100 and load(4)[-1].n_estimators == 50
+    cv = pd.read_csv(REPORT / "comparison.csv")
+    assert set(cv.Model) == set(NAMES)
+    assert cv.DefaultF1.between(0, 1).all()
 
 
 def test_selection():

@@ -36,7 +36,7 @@
 
 17. **What is feature selection?** Retaining a subset of candidate columns.
 
-18. **How does SelectKBest work?** It keeps the 24 largest training-only ANOVA F scores.
+18. **How does SelectKBest work?** It keeps the 24 largest (30 for MobileNetV2) training-only ANOVA F scores.
 
 19. **What can univariate selection miss?** Features useful only in combination may rank poorly by themselves.
 
@@ -88,7 +88,7 @@
 
 43. **What is a bootstrap sample?** A sample drawn with replacement.
 
-44. **How does AdaBoost differ from bagging?** Boosting trains sequentially and emphasizes mistakes. Bagging fits trees independently.
+44. **How does Gradient Boosting differ from bagging?** Gradient Boosting fits successive corrections to the loss gradient. Bagging fits trees independently.
 
 45. **Why use shallow learners for boosting?** Each step makes a relatively simple correction.
 
@@ -116,17 +116,17 @@
 
 57. **Why early stopping?** It restores a model from before validation loss stopped improving.
 
-58. **What is an autoencoder?** A network that compresses inputs and reconstructs them.
+58. **Why MobileNetV2?** It is a compact image network that lets us test whether visual features help classify structured logs.
 
-59. **Why train reconstruction on normal rows?** To learn a representation of typical activity.
+59. **How does a log become an image?** Scale 30 measurements, add six zeros, arrange a 6 by 6 grid, repeat it across three channels and resize to 96 by 96.
 
-60. **Why a linear reconstruction output?** Standardized features can be negative or larger than one.
+60. **What is a limitation of this conversion?** Neighboring measurements may be unrelated. Image filters assume spatial patterns that may not exist.
 
-61. **What is transfer learning here?** Reusing the locally trained encoder for labeled classification.
+61. **What is transfer learning here?** Reusing ImageNet weights to initialize a network for a new binary task.
 
-62. **What does freezing mean?** The encoder weights stay unchanged while the head learns.
+62. **What does freezing mean?** We keep early weights fixed while adapting later layers and a new head.
 
-63. **Does reconstruction error decide the label?** No. A supervised head produces the final score.
+63. **Why freeze batch normalization?** Tiny batches can produce unstable estimates of channel means and variances.
 
 64. **What is a confusion matrix?** Counts of correct and incorrect predictions for each actual class.
 
@@ -179,7 +179,6 @@
 - **Threshold** — Woh hadd jahan score pohanchay to model alert deta hai.
 - **Bagging aur boosting** — Bagging mein alag samples par trees bante hain. Boosting mein agla tree pehli ghaltiyon par zyada tawajjo deta hai.
 - **Stacking** — Aakhri model pehlay models ke scores ko milana seekhta hai.
-- **Autoencoder** — Data ko chhoti shakl mein badal kar dobara asal jaisa bananay ki koshish karta hai.
-- **Transfer learning** — Pehlay seekha hua encoder naye classification kaam mein istemal hota hai.
-- **Freezing** — Encoder ke weights nahin badaltay. Sirf naya hissa seekhta hai.
-- **Outlier** — Aam values se door reading bhi asli maslay ki nishani ho sakti hai, is liye usay foran nahin hatatay.
+- **MobileNetV2** — Log ke 30 numbers ko chhoti tasveer mein badal kar model ko dete hain.
+- **Transfer learning** — Pehlay tasveeron se seekhay huay weights ko log classification ke liye istemal kartay hain.
+- **Freezing** — Shuru ki layers ke weights ko badalnay se roktay hain. Aakhri layers ko naye data par train kartay hain.
