@@ -1,5 +1,7 @@
 # LogSense AI
 
+[Class presentation (10-slide PDF)](output/pdf/LogSense-AI.pdf) · [Project report](docs/PROJECT_REPORT.md) · [Viva questions](docs/VIVA_QUESTIONS.md)
+
 **[Open the live application](https://logsense-ai-basil.streamlit.app/)**  
 Streamlit Community Cloud runs the full ten-model version from this repository's main branch.
 
